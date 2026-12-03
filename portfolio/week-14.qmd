@@ -1,10 +1,10 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: " - "
+description: "Membatasi AI sebagai coach dan copilot saat menyusun pesan pribadi soal tunggakan dan ringkasan uji coba untuk grup badminton teman."
 categories: [AI, Ethics]
 ---
 
@@ -18,8 +18,145 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks Performance
 
-{{< include ../includes/evidence-template.md >}}
+Nama diganti inisial. Ini lanjutan Minggu 12. Grup badminton teman kami (14 anggota) menjalankan uji coba bayar per datang mulai 15 November. Dalam kesepakatan Minggu 12, saya memegang pengingat bulan November, dan tunggakan Oktober diselesaikan lewat pesan pribadi, dengan keputusan keringanan tetap di tangan F karena uangnya uang F.
+
+Pada Sabtu, 21 November 2026, saya harus menulis dua pesan:
+
+1. **Pesan pribadi kepada P.** Dari tunggakan Oktober Rp 215.000, Rp 140.000 sudah kembali ke F. Sisanya Rp 75.000 dari P, yang tidak datang sejak pertengahan Oktober dan jarang membalas grup.
+2. **Ringkasan uji coba minggu pertama untuk grup**, dikirim sebelum batas konfirmasi Sabtu 21.00 untuk main 22 November.
+
+## Persons, Characters, Objective, dan State
+
+| Person | Character dalam situasi ini | Authority | State |
+|---|---|---|---|
+| **P** | Teman SMA; menghilang dari grup sejak pertengahan Oktober; alasannya belum diketahui | Atas kabar dan keputusannya sendiri, termasuk mau kembali atau tidak | Tidak terlibat; belum tahu ada aturan baru |
+| **F** | Teman yang selama ini memesan lapangan; pemilik uang yang ditunggak | Satu-satunya yang boleh memberi keringanan | Lega karena berhenti menalangi; tidak ingin P merasa ditagih |
+| **Anggota grup** | 13 orang dengan keterlibatan berbeda | Atas konfirmasi dan pembayarannya sendiri | Baru menjalani satu minggu uji coba |
+| **Saya** | Pemegang pengingat bulan ini; teman P | Tidak ada atas uang F atau keputusan P | Cemas pesan ke P terbaca sebagai tagihan |
+
+Sebelum menulis, saya bertanya kepada F apa yang boleh saya sampaikan. Jawaban F: "Tanya kabarnya dulu. Kalau lagi susah, boleh dicicil. Kalau susah banget, bilang ke gua langsung, nanti gua pikirin." F tidak mengatakan utangnya dihapus.
+
+**Objective pesan ke P:** P tahu ia tetap diterima di grup, dan tahu ada jalan menyelesaikan tunggakan yang tidak mempermalukan, tanpa saya menjanjikan apa pun atas nama F.
+
+**Objective ringkasan grup:** anggota tahu hasil minggu pertama secara jujur dan ingat batas konfirmasi, tanpa ada nama yang disebut.
+
+## Peran AI yang Dipilih
+
+| Tugas | Peran AI | Alasan | Tanggung jawab saya |
+|---|---|---|---|
+| Pesan pribadi ke P | **Coach**: memberi umpan balik atas draf saya, tidak menulis ulang | Relasinya personal dan sensitif; suara harus suara saya | Menulis draf, memutuskan apa yang diubah, mengirim sendiri |
+| Ringkasan grup | **Copilot**: membuat draf dari data total | Isinya informasi rutin dan tidak personal | Memeriksa angka, meminta F meninjau, mengirim |
+| Membalas P bila ia menjawab | Tidak digunakan | Percakapan harus antara teman, dan keputusan keringanan milik F | Membalas sendiri dan meneruskan ke F |
+| Menentukan keringanan atau aturan grup | Tidak digunakan | Bukan authority saya, apalagi AI | F dan grup |
+
+Peran Delegate (AI mengirim atau membalas atas nama saya) dan Mediator (AI menengahi saya dengan P) sengaja tidak dipakai.
+
+## Prompt, Output, dan Human Revision: Pesan ke P
+
+Draf awal saya:
+
+> “P, apa kabar? Lama nggak main. Btw soal sewa Oktober masih ada 75 ribu ke F, kapan bisa transfer? Kalau lagi repot nggak apa-apa.”
+
+Prompt (Coach):
+
+> “Ini draf pesan saya untuk [teman] yang sudah sebulan tidak ikut main badminton dan masih punya sisa bayar sewa lapangan kepada [teman lain]. Saya ingin dia merasa tetap diterima, bukan ditagih. Tunjukkan bagian yang bisa terdengar menagih, menyalahkan, atau memaksa. Jangan tulis ulang pesannya. Jangan menambahkan janji yang tidak ada di draf.”
+
+Ringkasan output AI dan keputusan saya:
+
+| Umpan balik AI | Keputusan | Alasan |
+|---|---|---|
+| "Btw" membuat kabar terdengar hanya basa-basi sebelum tagihan | **Diterima**: kabar dan sewa dipisah menjadi dua paragraf | Sesuai objective |
+| "Kapan bisa transfer" mengasumsikan P mampu bayar sekarang | **Diterima dengan perubahan**: diganti pilihan, bukan pertanyaan waktu | Pilihan cicil memang dari F |
+| Usul menambah "F sudah ikhlas kalau kamu tidak bisa bayar" | **Ditolak** | F tidak pernah mengatakan itu; melampaui authority saya |
+| Usul menambah "kami semua kangen kamu" | **Diubah** menjadi "gua kangen main bareng" | Saya tidak bisa bicara atas nama 13 orang |
+| Usul menyebut aturan baru dan nomor rekening di pesan yang sama | **Ditolak** | Membuat pesan pertama terasa seperti tagihan; cukup jika P bertanya |
+
+Pesan yang saya kirim pukul 14.20:
+
+> “P, apa kabar? Udah lama nggak keliatan di lapangan, gua kangen main bareng. Sekarang sistem bayarnya udah ganti, jadi kalau mau balik, tinggal konfirmasi di grup.
+>
+> Satu lagi, soal sewa Oktober masih ada sisa 75 ribu ke F. F bilang boleh dicicil, nggak harus sekaligus. Kalau lagi susah, bisa langsung ngobrol sama F, nggak usah lewat grup. Nggak usah buru-buru dijawab.”
+
+P membalas pukul 20.05: "Sori baru bales, lagi ngurus kerjaan sambilan. Gua bisa nyicil 25 ribu tiap minggu sampe lunas. Minggu depan gua ikut main." Saya meneruskan tawaran itu ke F tanpa menjawab atas nama F. F setuju dan membalas P langsung.
+
+## Prompt, Output, dan Human Revision: Ringkasan Grup
+
+Prompt (Copilot):
+
+> “Buat ringkasan maksimal 60 kata untuk grup WhatsApp teman badminton. Data minggu pertama uji coba: 10 konfirmasi dan transfer sebelum batas, Rp 32.000 per orang, talangan Rp 0, satu slot dioper, nol batal tanpa pengganti. Grup berisi 14 anggota, kas cadangan Rp 20.000 per anggota. Jangan sebut nama. Jangan menyimpulkan uji coba berhasil. Ingatkan batas konfirmasi Sabtu 21.00.”
+
+Output AI:
+
+> “Uji coba minggu pertama sukses besar! 10 orang disiplin konfirmasi, talangan nol, kas cadangan sudah terkumpul Rp 280.000. Terima kasih semua anggota yang tertib. Yuk pertahankan, jangan lupa konfirmasi Sabtu jam 21.00!”
+
+| Output AI | Revisi | Alasan |
+|---|---|---|
+| “Sukses besar” | “Minggu pertama jalan” | Satu minggu belum bukti; melanggar instruksi prompt |
+| “Kas cadangan Rp 280.000” | “Rp 240.000” | AI menghitung 14 x Rp 20.000; F mengecek, yang sudah membayar baru 12 orang |
+| “Anggota yang tertib” | Dihapus | Menyiratkan ada yang tidak tertib; bisa terbaca menyindir |
+| Ajakan "pertahankan" | Diganti dengan cek tengah 29 November | Memberi alasan konkret, bukan tekanan |
+
+Versi terkirim pukul 16.40, setelah F meninjau angka:
+
+> “Update uji coba minggu pertama: 10 orang konfirmasi dan transfer sebelum batas, talangan nol rupiah, satu slot dioper. Kas cadangan Rp 240.000. Masih satu minggu, jadi kita lihat lagi di cek tengah Minggu 29 November. Konfirmasi buat besok paling lambat malam ini jam 21.00.”
+
+## Privacy, Authority, dan Risk Review
+
+| Risiko | Pemeriksaan |
+|---|---|
+| **Privacy** | Nama P dan F diganti placeholder di prompt; tangkapan layar chat dan nomor rekening tidak dimasukkan ke AI; hanya angka total untuk ringkasan grup |
+| **Profiling** | Saya tidak meminta AI menebak alasan P menghilang. Dugaan soal kondisi orang lain tidak diserahkan ke model |
+| **Manipulation** | Saya menolak kalimat yang bisa membuat P merasa bersalah agar cepat membayar |
+| **Dependency** | AI hanya diminta memberi umpan balik, tidak diminta menulis ulang atau mengirim pesan ke P |
+| **Authority error** | AI dua kali melampaui authority: "F sudah ikhlas" dan angka kas. Keduanya ditangkap karena saya memeriksa ke F |
+
+## Alasan Tidak Menggunakan Lebih Banyak AI
+
+- Pesan ke P adalah percakapan antara teman. Kalau AI yang menulis, P menerima kehangatan yang bukan milik saya.
+- Volume pesannya kecil. Menulis sendiri tidak lebih lama dari memeriksa tulisan AI.
+- Balasan P memuat informasi pribadi tentang pekerjaannya. Balasan itu tidak saya masukkan ke AI.
+- Keputusan keringanan dan aturan grup punya pemilik yang jelas: F dan grup.
+
+## Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | P, F, grup, dan saya dibedakan dari sisi character, authority, dan state. Authority F atas uang dicek sebelum menulis, dan batas saya dinyatakan. |
+| **Objective & state** | Dua pesan dengan objective berbeda: relasi dulu untuk P, informasi jujur untuk grup. State P yang tidak diketahui tidak ditebak. |
+| **Repertoire & language** | Peran AI dipilih per tugas (Coach, Copilot, tidak digunakan). Prompt memuat batas. Revisi dapat dibandingkan baris per baris dengan alasannya. |
+| **Response & adaptation** | Umpan balik AI mengubah struktur pesan ke P. Pemeriksaan F mengoreksi angka kas. Balasan P diteruskan ke F, bukan dijawab sendiri. |
+| **Agreement, action & relationship** | Kesepakatan cicilan dibuat langsung antara P dan F. Relationship ownership tetap pada manusia. P menyatakan akan ikut main minggu berikutnya, dan tunggakannya tidak dibahas di grup. |
+
+## Penggunaan AI
+
+AI digunakan sebagai coach untuk draf pesan pribadi dan sebagai copilot untuk ringkasan grup, dengan prompt, output, dan revisi yang tercatat di atas. Saya menolak tiga output AI: klaim bahwa F sudah ikhlas, pernyataan atas nama seluruh grup, dan "sukses besar" beserta angka kas yang salah. AI tidak dipakai untuk membalas P, menebak alasan P menghilang, atau memutuskan keringanan. Data pribadi, tangkapan layar, dan nomor rekening tidak dimasukkan ke AI.
+
+## Feedback dan Tindak Lanjut
+
+Feedback terpenting datang dari F saat meninjau ringkasan grup: "angka kasnya kok gede?" AI menghitung dari aturan, bukan dari kenyataan, dan saya hampir mengirimnya. Next practice saya: setiap angka dari AI dicek ke orang yang memegang datanya sebelum dikirim. Indikatornya, tidak ada koreksi angka setelah pesan terkirim.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Persons dan authority dibedakan; batas saya dan authority F atas uang dijaga. |
+| **Objective & State** | 4 | Objective berbeda untuk dua pesan; state P yang tidak diketahui tidak ditebak. |
+| **Repertoire, Language & AI** | 4 | Peran AI dipilih dan dibatasi per tugas; prompt, output, dan revisi dapat dibandingkan; output yang melampaui authority ditolak. |
+| **Response & Adaptation** | 4 | Umpan balik AI dan pemeriksaan F mengubah isi pesan; balasan P diteruskan ke pemilik keputusan. |
+| **Agreement, Action & Relationship** | 4 | Kesepakatan cicilan dibuat langsung antara P dan F; privacy, manipulation, dan dependency diperiksa; alasan tidak memakai AI lebih jauh jelas. |
+
+**Total: 20 / 20 - Lanjut**
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** - / 20
+
+**Evidence yang mendukung:**  -
+
+**Prioritas perbaikan:**  -
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
