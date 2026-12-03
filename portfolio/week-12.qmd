@@ -1,10 +1,10 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: " - "
+description: "Memfasilitasi grup badminton teman memilih cara bayar sewa lapangan yang tidak membebani satu orang, lengkap dengan uji coba, safeguard, dan review."
 categories: [Community, Deliberation]
 ---
 
@@ -18,8 +18,161 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks Performance
 
-{{< include ../includes/evidence-template.md >}}
+Nama diganti inisial. Saya ikut grup badminton berisi 14 teman, campuran teman SMA dan teman kuliah, yang main setiap Minggu pukul 16.00-18.00 di lapangan sewaan. Kami menyewa dua lapangan, Rp 160.000 per lapangan untuk dua jam, jadi Rp 320.000 per minggu. Selama ini F yang memesan lapangan dan membayar di muka, lalu biaya dibagi rata kepada yang datang dan ditransfer ke F setelah main.
+
+Sepanjang Oktober (4, 11, 18, dan 25 Oktober), F menalangi Rp 1.280.000. Per 1 November masih ada Rp 215.000 yang belum kembali kepadanya. Di grup WhatsApp tercatat sembilan kali batal kurang dari tiga jam sebelum main, sementara rata-rata yang datang sembilan orang. F tidak pernah mengeluh di grup, tetapi pada Minggu, 1 November, ia menulis "minggu depan gua nggak bisa nalangin dulu ya". Itu pertama kalinya ia bicara soal uang. Untuk main 8 November, F tetap memesan lapangan, tetapi meminta transfer sebelum main. Sebelas orang mentransfer Rp 30.000 pada Sabtu malam, sehingga F tidak menalangi. Cara darurat itulah yang membuat diskusi ini perlu.
+
+Diskusi berlangsung Minggu, 8 November 2026, pukul 18.10 setelah main, di warung dekat lapangan, selama sekitar 35 menit. Hadir 11 dari 14 anggota. Tiga yang tidak hadir sudah menitipkan pendapat lewat pesan sebelum diskusi. Saya mengusulkan diskusi ini dan menjadi fasilitator, tetapi saya juga anggota yang ikut membayar.
+
+Objective saya: grup memilih cara bayar yang tidak lagi bergantung pada satu orang, tanpa membuat anggota yang jarang datang atau yang sedang sulit keuangan merasa disingkirkan. Objective yang bersaing: menyelesaikan masalah uang tanpa mempermalukan siapa pun yang masih menunggak, dan menjaga suasana grup yang dasarnya pertemanan.
+
+## Community Person Map
+
+Saya memetakan orang, bukan kubu. Dua orang yang posisinya sama bisa punya alasan yang sangat berbeda.
+
+| Person | Fact yang dibawa | Story | Value | Position awal |
+|---|---|---|---|---|
+| **F** (memesan dan menalangi) | Menalangi Rp 1.280.000 di Oktober; Rp 215.000 belum kembali | "Kalau gua berhenti nalangin, grup bubar" | Tanggung jawab, tidak enak menagih teman | Belum menyatakan, hanya "nggak bisa nalangin dulu" |
+| **K** (kerja shift di minimarket) | Jadwal shift keluar tiap Jumat dan kadang ditukar mendadak; termasuk yang beberapa kali batal | "Gua dianggap nggak serius" | Ingin tetap ikut walau jadwal tidak pasti | Bayar per datang, tanpa denda batal |
+| **S** (paling rutin datang) | Datang di keempat Minggu Oktober | "Yang rutin selalu nombok kalau yang lain batal" | Kepastian dan keteraturan | Iuran bulanan rata |
+| **H** (jarang datang) | Datang dua kali di Oktober | "Bulanan itu rugi buat yang jarang" | Bayar sesuai pakai | Bayar per datang |
+| **T** (baru bergabung September) | Dua kali telat transfer di Oktober | Belum mengatakan apa pun di awal | Belum terlihat | Belum ada |
+| **Saya** | Datang tiga kali di Oktober | "Masalahnya di satu orang yang nanggung" | Beban adil | Belum menentukan |
+
+Power di grup tidak sama. F punya kontak lapangan dan selama ini memegang uang, sehingga keputusan praktis bergantung padanya. S paling lama ikut dan suaranya paling didengar. T anggota paling baru dan paling sungkan. Ada juga satu anggota yang belum datang sejak pertengahan Oktober dan masih punya tunggakan. Soal itu sengaja tidak saya bahas di forum.
+
+## Tiga Frames
+
+Saya membuka dengan menyampaikan bahwa ada beberapa cara melihat masalah yang sama. Saya meminta grup menambah atau membantah, bukan memilih salah satu.
+
+| Frame | Rumusan yang saya sampaikan | Respons |
+|---|---|---|
+| **Keadilan biaya** | "Yang main, yang bayar sesuai pemakaian" | H dan K setuju; S mengingatkan bahwa yang batal tetap membuat lapangan terbayar |
+| **Beban satu orang** | "Jangan ada satu orang yang nanggung duit semua orang" | Semua mengangguk; F diam, lalu bilang "bukan cuma duitnya, nagihnya yang nggak enak" |
+| **Grup tetap jalan** | "Yang jarang datang tetap merasa diajak, bukan didenda" | T pertama kali bicara di sini |
+
+Frame kedua paling membuka percakapan. Frame itu tidak menjadikan siapa pun pihak yang salah, dan F akhirnya menyebut kebutuhannya sendiri.
+
+## Enam Options
+
+| Opsi | Isi | Kelebihan | Kekurangan |
+|---|---|---|---|
+| **1** | Iuran bulanan rata untuk 14 anggota | Pasti, F tidak menalangi | Rp 80.000 x 14 = Rp 1.120.000, kurang dari Rp 1.280.000 sebulan; memberatkan yang jarang datang |
+| **2** | Bayar per datang: konfirmasi dan transfer paling lambat Sabtu 21.00; batal setelahnya tetap bayar | Biaya sesuai pemakaian; uang masuk sebelum main | Memberatkan yang jadwalnya tidak pasti |
+| **3** | Sewa satu lapangan saja | Biaya turun separuh | Delapan orang lebih harus bergantian lama |
+| **4** | Campuran: anggota tetap bulanan, sisanya per datang | Cocok untuk S dan H sekaligus | Perhitungan rumit, perlu pencatat |
+| **5** | Pemesanan dan talangan bergilir tiap bulan | Beban F berpindah | Masalah talangan tetap ada, hanya pindah orang |
+| **6** | Kas cadangan Rp 20.000 sekali per anggota | Menutup selisih tanpa menalangi | Tidak menyelesaikan masalah batal |
+
+Saya tidak membuka dengan voting. Sebelum menghitung, setiap yang hadir bicara satu kali bergiliran, mulai dari yang paling jarang bicara.
+
+## Deliberation Evidence
+
+> **K:** “Gua bukan nggak serius. Shift gua keluar Jumat, terus kadang ada yang minta tuker Sabtu malem. Kalau batal setelah jam sembilan tetep bayar, gua bisa bayar buat main yang nggak gua mainin.”
+>
+> **S:** “Tapi lapangannya tetep kebayar, K. Yang nombok siapa?”
+>
+> **K:** “Iya, gua ngerti. Makanya gua nggak minta gratis.”
+>
+> **Saya:** “Kalau yang batal bisa ngoper slot-nya ke orang lain di grup, masih jadi masalah buat lu, S?”
+>
+> **S:** “Kalau ada yang gantiin, ya nggak.”
+>
+> **T:** “Boleh ngomong? Gua telat transfer dua kali itu karena nggak tau nomor rekening F. Gua sungkan nanya, takut dikira nggak mau bayar.”
+>
+> **F:** “Ya ampun, harusnya gua pin.”
+>
+> **H:** “Bulanan gua tetep keberatan. Oktober gua cuma dua kali.”
+>
+> **S:** “Bulanan dinaikin aja jadi sembilan puluh dua ribu, pas buat sebulan.”
+>
+> **Saya:** “Itu menutup biaya, tapi H sama dua orang lain yang jarang bakal bayar lebih dari yang mereka pakai. Bisa kita coba opsi 2 dulu dengan oper slot, ditambah kas cadangan, lalu bulanan jadi pembanding di review?”
+>
+> **S:** “Gua tetep lebih suka bulanan. Tapi yaudah, coba.”
+
+Respons K mengubah opsi 2. Aturan "batal tetap bayar" saya tambah dengan "kecuali slot dioper ke anggota lain". Respons T menghasilkan satu tindakan kecil yang tidak ada di daftar opsi: aturan dan nomor rekening disematkan di deskripsi grup.
+
+## Sufficient Agreement dan Dissent
+
+Uji coba yang diusulkan: opsi 2 dengan oper slot, ditambah opsi 6.
+
+- **Setuju:** 8 dari 11 yang hadir, termasuk F, K, T, dan saya.
+- **Abstain:** 2, termasuk H, yang setuju per datang tetapi tidak suka kas cadangan.
+- **Menolak:** 1, yaitu S, yang tetap memilih iuran bulanan.
+
+Penolakan S saya tulis di ringkasan beserta alasannya, dan iuran bulanan dijadikan pembanding saat review. Tiga anggota yang tidak hadir menerima ringkasan pada Minggu malam dan diberi waktu menyampaikan keberatan sampai Rabu, 11 November, pukul 21.00.
+
+## Safeguards
+
+| Risiko | Safeguard |
+|---|---|
+| Nama yang telat bayar atau masih menunggak jadi bahan omongan | Tidak ada daftar nama di grup; pengingat dikirim lewat pesan pribadi |
+| F tetap menjadi penagih | Pengingat bulan November dipegang saya, bukan F |
+| Tunggakan Oktober dibahas terbuka | Diselesaikan lewat pesan pribadi; keputusan soal keringanan tetap milik F, karena uangnya uang F |
+| Anggota yang sedang kesulitan uang mundur diam-diam | Boleh bilang kepada saya secara pribadi, tidak perlu menjelaskan di grup |
+| Selisih pembulatan atau satu orang batal tanpa pengganti | Ditutup dari kas cadangan, bukan dari F |
+| Aturan terlupa | Ditulis di deskripsi grup bersama nomor rekening F |
+
+## Collective Action dan Review Plan
+
+| Hal | Isi |
+|---|---|
+| **Aturan uji coba** | Konfirmasi dan transfer paling lambat Sabtu 21.00. Biaya = Rp 320.000 dibagi jumlah konfirmasi, dibulatkan ke atas ke ribuan, selisihnya masuk kas. Batal setelah batas tetap bayar, kecuali slot dioper |
+| **Periode uji coba** | 15, 22, dan 29 November serta 6 Desember 2026 |
+| **Owner** | F: memesan lapangan dan mengecek mutasi Sabtu 21.00. Saya: memperbarui deskripsi grup Senin, 9 November, dan mengirim pengingat pribadi. Kas cadangan dicatat terbuka di catatan grup, hanya totalnya |
+| **Ukuran** | F menalangi Rp 0 tiap minggu; batal tanpa pengganti; jumlah yang datang |
+| **Cek tengah** | Minggu, 29 November, setelah main |
+| **Review** | Minggu, 6 Desember, setelah main: dibandingkan dengan opsi bulanan usulan S |
+
+Evidence action yang sudah ada:
+
+- Senin, 9 November: deskripsi grup diperbarui dengan aturan, batas waktu, dan nomor rekening F.
+- Rabu, 11 November, 21.00: tidak ada keberatan dari tiga anggota yang tidak hadir. Satu menanyakan apakah boleh ikut sesekali, dan jawabannya ya, dengan aturan yang sama.
+- Sabtu, 14 November, 21.00: 10 orang konfirmasi dan transfer, Rp 32.000 per orang. F menalangi Rp 0.
+- Minggu, 15 November: 10 orang datang. K mengoper slot-nya ke anggota lain karena tukar shift, dan tidak ada yang batal tanpa pengganti.
+
+Satu minggu belum cukup untuk menyimpulkan uji coba berhasil. Saya mencatatnya sebagai awal, bukan hasil.
+
+## Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Anggota dipetakan sebagai orang dengan fact, story, value, dan position sendiri, bukan kubu "rajin" dan "jarang". Power F (uang dan kontak lapangan), S (senioritas), dan T (paling baru) dibaca dan diberi ruang berbeda. |
+| **Objective & state** | Masalah uang dipisahkan dari rasa malu. Tujuan grup tetap jalan bersaing dengan keadilan biaya. Uncertainty: satu minggu uji coba belum bukti. |
+| **Repertoire & language** | Tiga frames tanpa pihak yang disalahkan; enam options dengan hitungan yang terlihat; giliran bicara dari yang paling jarang bicara. |
+| **Response & adaptation** | Cerita K menambah aturan oper slot; pengakuan T menambah deskripsi grup; hitungan opsi 1 mengubah usul S menjadi pembanding di review. |
+| **Agreement, action & relationship** | Sufficient agreement dengan dissent S tercatat, safeguard privasi, owner, ukuran, cek tengah, dan review. Peran penagih dipindahkan dari F. |
+
+## Penggunaan AI
+
+AI digunakan setelah diskusi untuk memeriksa apakah ringkasan saya kehilangan keberatan seseorang. AI menemukan bahwa versi awal saya tidak menyebut abstain H. Saya menolak usulan AI untuk memasang daftar "yang sudah dan belum bayar" di grup demi transparansi, karena itu bertentangan dengan safeguard yang disepakati dan bisa mempermalukan anggota yang sedang kesulitan. Saya juga menolak rekomendasi AI untuk langsung memilih iuran bulanan, karena hitungannya tidak menutup biaya sebulan. Nama dan nominal per orang tidak saya masukkan ke AI, hanya angka total.
+
+## Feedback dan Tindak Lanjut
+
+Feedback terpenting datang dari F: yang berat bukan hanya uangnya, tetapi menagih teman. Itu mengubah fokus saya dari aturan bayar ke siapa yang memegang pengingat. Next practice saya: sebelum menyusun opsi, saya bertanya kepada orang yang paling menanggung masalah, bagian mana yang paling berat baginya. Indikatornya, opsi yang dipilih mengurangi beban yang ia sebut, bukan beban yang saya kira.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Community dipetakan per orang dengan fact, story, value, dan position; power F, S, dan T dibaca dan diberi ruang. |
+| **Objective & State** | 4 | Objective bersaing (uang, malu, kebersamaan) dikelola; uncertainty uji coba dinyatakan. |
+| **Repertoire, Language & AI** | 4 | Tiga frames, enam options dengan hitungan, giliran bicara; output AI yang melanggar privasi dan salah hitung ditolak. |
+| **Response & Adaptation** | 4 | Cerita K dan T mengubah aturan uji coba dan menambah tindakan baru. |
+| **Agreement, Action & Relationship** | 4 | Sufficient agreement, dissent S, safeguard, owner, ukuran, cek tengah, dan review tercatat; peran penagih berpindah dari F. |
+
+**Total: 20 / 20 - Lanjut**
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** - / 20
+
+**Evidence yang mendukung:**  -
+
+**Prioritas perbaikan:**  -
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
