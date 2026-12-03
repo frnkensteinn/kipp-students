@@ -1,10 +1,10 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Integrated person-centered communication performance."
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: " - "
+description: "Memfasilitasi cek tengah uji coba bayar per datang grup badminton teman, mengubah rekomendasi setelah respons, dan menutup dengan agreement serta disagreement yang spesifik."
 categories: [Assessment, Capstone]
 ---
 
@@ -18,8 +18,165 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks Performance
 
-{{< include ../includes/evidence-template.md >}}
+Nama diganti inisial. Ini lanjutan Minggu 12 dan 14. Grup badminton teman kami menjalankan uji coba bayar per datang sejak 15 November, dengan cek tengah yang sudah dijadwalkan pada Minggu, 29 November 2026, setelah main. Cek tengah berlangsung pukul 18.05 di warung dekat lapangan, selama sekitar 25 menit, dengan delapan anggota yang hadir hari itu.
+
+Saya menjadi fasilitator, karena saya yang mengusulkan diskusi Minggu 12 dan memegang pengingat bulan November. Di awal, saya meminta izin agar T menjadi observer dan mencatat tiga hal: kapan saya memotong orang, siapa yang belum bicara, dan apakah saya mendorong pilihan saya sendiri. T juga boleh menyela satu kali bila saya memotong orang berulang. Semua yang hadir setuju. Pertemuan tidak direkam. Transcript di bawah disusun dari catatan T dan catatan saya yang ditulis segera setelah pertemuan, lalu dicocokkan berdua.
+
+## Data Tiga Minggu Uji Coba
+
+| Minggu | Konfirmasi | Datang | Biaya per orang | Talangan F | Batal setelah batas |
+|---|---|---|---|---|---|
+| 15 November | 10 | 10 | Rp 32.000 | Rp 0 | 1, dioper |
+| 22 November | 9 | 8 | Rp 36.000 (Rp 4.000 sisa pembulatan masuk kas) | Rp 0 | 2: 1 dioper, 1 tanpa pengganti dan tetap membayar |
+| 29 November | 8 | 8 | Rp 40.000 | Rp 0 | 0 |
+
+Kas cadangan per 29 November: Rp 244.000, belum pernah dipakai.
+
+## Person, Character, dan State Map
+
+| Person | Character hari itu | Objective | Authority | State sebelum cek tengah |
+|---|---|---|---|---|
+| **F** | Pemesan lapangan, tidak lagi menalangi | Talangan tetap nol, grup tetap jalan | Pemesanan dan perubahan lapangan | Lega; belum bicara soal biaya |
+| **S** | Anggota paling rutin; menolak uji coba di Minggu 12 | Iuran bulanan yang pasti | Atas suaranya sendiri | Menunggu bukti bahwa usulnya lebih baik |
+| **H** | Jarang datang, bayar per datang | Biaya tidak naik terus | Atas suaranya sendiri | Mulai keberatan dengan biaya |
+| **K** | Kerja shift; memakai oper slot | Tetap bisa ikut walau jadwal berubah | Atas suaranya sendiri | Puas dengan oper slot |
+| **T** | Anggota baru; observer hari itu | Mencatat dengan jujur | Atas catatan observasinya | Netral, tidak ikut memutuskan |
+| **Saya** | Fasilitator sekaligus anggota yang mengusulkan uji coba | Keputusan berbasis data untuk lanjut, ubah, atau berhenti | Tidak ada atas lapangan atau uang F | Yakin uji coba berjalan baik |
+
+Satu anggota yang baru kembali setelah absen sebulan juga hadir. Penyelesaian tunggakannya urusan pribadinya dengan F, dan sengaja tidak dibahas.
+
+## Performance Plan
+
+1. Menyampaikan data tiga minggu dalam dua menit.
+2. Memeriksa interpretasi data bersama, sebelum memberi rekomendasi.
+3. Membuka giliran bicara, dimulai dari yang belum bicara.
+4. Membahas opsi, termasuk usul bulanan S yang dijanjikan sebagai pembanding.
+5. Menutup dengan owner, batas waktu, review 6 Desember, dan disagreement yang tercatat.
+
+## Transcript dan Decisive Adaptation
+
+> **Saya:** “Tiga minggu, F nalangin nol rupiah. Batal tanpa pengganti cuma sekali, dan orangnya tetep bayar. Jadi menurut gua cara bayar baru ini jalan, gua usul lanjut tanpa perubahan sampai review 6 Desember.”
+>
+> **H:** “Jalan buat F iya. Tapi tiap minggu makin mahal. Tiga puluh dua, tiga puluh enam, sekarang empat puluh. Buat gua empat puluh ribu udah berat.”
+>
+> **Saya:** “Itu karena akhir November banyak yang ujian, jadi yang dateng lebih...”
+>
+> **H:** “Bisa jadi. Tapi gua juga mikir-mikir mau dateng kalau segitu.”
+>
+> **K:** “Itu dia. Makin mahal, makin dikit yang dateng, makin mahal lagi.”
+>
+> **S:** “Makanya bulanan. Bayarnya pasti, nggak tergantung siapa yang dateng.”
+>
+> **Saya:** “Bulanan tetep bisa...”
+
+Di titik ini saya menyimpang dari rencana. Langkah 2 seharusnya memeriksa interpretasi data bersama, tetapi saya langsung membuka dengan rekomendasi. T lalu memakai satu kesempatan menyelanya dan berkata, "Lu udah dua kali jawab H pakai data sebelum H selesai."
+
+> **Saya:** “Bener. Gua terlalu cepet bilang cara bayar baru ini jalan. Ukuran yang kita pasang cuma talangan F, dan itu tercapai. Tapi ada ukuran yang nggak kita pasang: biaya per orang. H, K, kalian berdua lagi ngomong soal itu. Gua salah tadi nyebutnya ‘karena ujian’ tanpa nanya.”
+>
+> **Saya:** “F, lapangan kedua itu bisa dibatalin nggak kalau yang konfirmasi sedikit?”
+>
+> **F:** “Bisa, paling telat Sabtu jam enam sore. Lewat dari itu bayar penuh.”
+>
+> **H:** “Kalau cuma satu lapangan, delapan orang jadi dua puluh ribu. Nunggu giliran lebih lama, tapi gua mending gitu.”
+>
+> **S:** “Delapan orang satu lapangan itu nunggunya lama banget.”
+>
+> **Saya:** “Itu gua catat sebagai pertanyaan terbuka buat 6 Desember. Minggu depan kita coba dulu.”
+>
+> **K:** “Tapi kalau batas konfirmasi jadi jam enam sore, gua susah. Tuker shift biasanya baru ketahuan Sabtu malem.”
+>
+> **Saya:** “Gimana kalau batas konfirmasi jam enam sore buat nentuin jumlah lapangan, tapi oper slot tetep boleh sampai Minggu jam dua belas siang?”
+>
+> **K:** “Itu masih bisa. Gua lebih suka jam sembilan, tapi oke.”
+
+Adaptasi yang menentukan: saya membatalkan rekomendasi "lanjut tanpa perubahan" yang saya bawa. Respons H dan K menunjukkan ukuran yang tidak kami pasang. Informasi dari F tentang batas pembatalan lapangan menghasilkan aturan baru. Batas konfirmasi berubah dari Sabtu 21.00 menjadi 18.00. Perubahan itu merugikan K, jadi kami menyeimbangkannya dengan batas oper slot yang lebih panjang.
+
+## Agreement
+
+| Hal | Isi |
+|---|---|
+| **Aturan baru** | Batas konfirmasi Sabtu 18.00. Bila konfirmasi 8 orang atau kurang, F membatalkan lapangan kedua dan bermain satu lapangan. Oper slot boleh sampai Minggu 12.00 |
+| **Ukuran baru** | Selain talangan F, biaya per orang dicatat tiap minggu |
+| **Owner F** | Mengecek konfirmasi Sabtu 18.00, memutuskan satu atau dua lapangan, dan mengumumkannya paling lambat 18.15 |
+| **Owner saya** | Memperbarui deskripsi grup dan mengirim ringkasan pertemuan pada Senin, 30 November |
+| **Owner S** | Menyiapkan hitungan iuran bulanan untuk anggota yang mau ikut, sebagai pembanding di review |
+| **Review** | Minggu, 6 Desember 2026, setelah main (rencana); pertanyaan terbuka: apakah 8 orang di satu lapangan terlalu lama menunggu |
+
+## Specific Disagreement
+
+- **S** tetap tidak setuju dengan bayar per datang. Ia menganggap aturan satu-atau-dua lapangan "nambal masalah yang harusnya beres pakai bulanan". Keberatannya dicatat dengan kalimatnya sendiri. Usul bulanan menjadi tugas S untuk review, bukan ditutup.
+- **K** menerima batas 18.00 dengan keberatan, karena lebih memilih 21.00. Bila batas baru membuat K batal lebih dari satu kali sampai review, batas waktu dibahas ulang.
+
+Ringkasan yang saya bacakan di akhir pertemuan menyebut kedua disagreement ini. Di versi pertama ringkasan, saya mengucapkan "kita semua sepakat". S langsung menyela, "Gua belum sepakat, ya," dan saya mengulang ringkasan dengan menyebut keberatan S.
+
+## Relationship Outcome
+
+- **H** mengatakan ia akan datang minggu depan "kalau satu lapangan". H merasa keberatannya didengar, bukan dijelaskan.
+- **K** tetap ikut dengan aturan yang sedikit merugikannya, karena oper slot dipertahankan.
+- **S** tidak mendapat keputusan yang ia mau, tetapi mendapat peran resmi untuk membandingkan. Setelah pertemuan S berkata, "Oke, gua bikin hitungannya, biar kelihatan."
+- **F** tidak lagi menalangi dan tidak lagi menagih. Keputusan lapangan yang memang wewenangnya kini menjadi bagian aturan.
+- Anggota yang baru kembali ikut membayar sesuai aturan, dan tidak ada yang menyinggung absennya.
+
+## Observer Feedback dan Replay
+
+Catatan T setelah pertemuan:
+
+1. "Lu dua kali jawab H sebelum H selesai, dan dua-duanya pakai data."
+2. "Lu baru nanya F soal lapangan setelah K ngomong. Padahal F yang paling tahu pilihannya, dan dari awal F belum ngomong."
+3. "Pas ngerangkum pertama kali, lu bilang ‘kita semua sepakat’, padahal S belum, sampai S sendiri yang harus nyela."
+
+Replay pembukaan yang akan saya pakai pada review 6 Desember:
+
+> “Ini data tiga minggu. Talangan F nol. Biaya per orang naik dari 32 ke 40 ribu, dan itu yang belum kita ukur dari awal. Sebelum gua ngasih pendapat, gua mau denger dulu dari yang paling ngerasain biayanya.”
+
+## AI Critique
+
+AI saya gunakan sebelum pertemuan untuk merangkum data tiga minggu dalam tabel dan mencari caveat yang terlewat. AI menyimpulkan "uji coba berhasil karena talangan nol". Kesimpulan itu saya pakai sebagai pembuka, dan justru itu yang dibantah H dan K. Kesalahannya bukan hanya pada AI: saya dan AI sama-sama hanya melihat ukuran yang kami pasang. AI tidak menyebut tren biaya per orang, walau angkanya ada di tabel. Setelah pertemuan, AI tidak dipakai lagi untuk ringkasan grup, dan catatan observasi T tidak dimasukkan ke AI.
+
+## Reflection
+
+Semester ini saya belajar bahwa data yang saya kumpulkan sendiri paling mudah membuat saya yakin terlalu cepat. Di Minggu 6 saya salah memilih target pertama, di Minggu 11 saya hampir menerima persetujuan D yang palsu, dan di cek tengah ini saya membela data sebelum mendengar. Yang berubah adalah reaksi saya setelah dikoreksi: berhenti, mengakui di depan orang yang mengoreksi, lalu bertanya kepada orang yang punya authority atas pilihannya. Tindakan konkret saya berikutnya ada di replay di atas: membuka review 6 Desember dengan mendengar sebelum merekomendasikan.
+
+## Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Enam person dipetakan dengan objective, authority, dan state. Saya menyadari posisi ganda sebagai fasilitator dan pengusul uji coba, dan memakai observer untuk mengimbanginya. |
+| **Objective & state** | Objective keputusan berbasis data bersaing dengan keyakinan saya sendiri. State berubah: dari rekomendasi "lanjut" ke aturan baru. Disagreement S dan K dikelola, bukan dihapus. |
+| **Repertoire & language** | Rencana lima langkah; data dalam tabel; pengakuan terbuka ("gua salah tadi"); pertanyaan kepada pemilik authority (F). Ringkasan diulang ketika ternyata tidak akurat. |
+| **Response & adaptation** | Respons H dan K serta sela T mengubah rekomendasi, ukuran, dan aturan. Informasi F menentukan batas waktu baru. Kerugian bagi K diimbangi oper slot. |
+| **Agreement, action & relationship** | Owner, batas waktu, ukuran baru, dan review 6 Desember jelas. Disagreement S dan K spesifik dan tercatat. Relationship outcome dicatat per orang. |
+
+## Penggunaan AI
+
+AI digunakan sebelum pertemuan untuk merangkum data tiga minggu dan mencari caveat. Seperti tercatat di AI critique, kesimpulan AI "uji coba berhasil karena talangan nol" ternyata keliru dan saya tolak setelah respons H dan K. Pembuka berbasis kesimpulan AI itu menyimpang dari rencana saya sendiri. Untuk review 6 Desember, saya menolak usulan AI yang kembali menyarankan membuka dengan rekomendasi, dan memakai pembuka replay di atas. Keputusan dan catatan observer tidak diserahkan ke AI.
+
+## Feedback dan Tindak Lanjut
+
+Feedback terpenting datang dari observer T: saya menjawab data dengan data sebelum orang selesai bicara. Next practice saya: dalam pertemuan yang membahas usul saya sendiri, saya bicara paling akhir pada putaran pertama, dan menunjuk observer setiap kali saya menjadi pengusul. Indikatornya, observer tidak mencatat saya memotong orang dengan data.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Person, character, authority, dan state dipetakan; posisi ganda saya diimbangi observer. |
+| **Objective & State** | 4 | Objective, state, dan rencana jelas; keyakinan awal saya direvisi oleh evidence yang diamati. |
+| **Repertoire, Language & AI** | 4 | Data disajikan berlapis, pengakuan terbuka, ringkasan dikoreksi; kesimpulan AI dikritik secara spesifik, termasuk bagian kesalahan saya sendiri. |
+| **Response & Adaptation** | 4 | Decisive adaptation ditopang respons H dan K, sela observer, dan informasi F, lalu mengubah aturan dan ukuran. |
+| **Agreement, Action & Relationship** | 4 | Agreement dengan owner dan review; disagreement S dan K spesifik; relationship outcome per orang; refleksi ditunjukkan lewat tindakan. |
+
+**Total: 20 / 20 - Lanjut**
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** - / 20
+
+**Evidence yang mendukung:**  -
+
+**Prioritas perbaikan:**  -
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
