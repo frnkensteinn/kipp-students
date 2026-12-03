@@ -1,10 +1,10 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: " - "
+description: "Membagikan pelajaran tabel pemilik bagian dari tugas kelompok kepada publik secara sederhana, jujur tentang batas evidence, dan dikoreksi setelah respons."
 categories: [Public, Contribution]
 ---
 
@@ -18,8 +18,129 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks Performance
 
-{{< include ../includes/evidence-template.md >}}
+Nama diganti inisial. Tugas besar 2 tim saya (N, D, R, dan saya) dikumpulkan N pada Jumat, 13 November 2026, sebelum tenggat. Pada sesi gabung Selasa, 10 November, review singkat aturan status tidak menemukan kebingungan, jadi aturan dari Minggu 11 dipakai sampai selesai. Sampai pengumpulan, riwayat revisi tidak mencatat bagian tertimpa.
+
+Beberapa adik tingkat dan teman dari kelas lain bertanya cara kami membagi tugas. Saya memutuskan membagikan pelajarannya sebagai unggahan carousel lima slide di akun Instagram pribadi saya pada Sabtu, 14 November 2026, pukul 10.00. Sebelum mengunggah, saya meminta izin N, D, dan R lewat grup pada Jumat malam.
+
+## Public Character, Target, dan Objective
+
+**Public character:** mahasiswa yang berbagi pengalaman satu tim, bukan ahli manajemen proyek dan bukan perwakilan mata kuliah atau kampus.
+
+**Target:** mahasiswa yang sedang atau akan mengerjakan tugas kelompok. Mereka bukan satu massa. Saya membayangkan tiga orang berbeda:
+
+| Person di publik | Context | Yang ia butuhkan dari unggahan |
+|---|---|---|
+| Koordinator yang kewalahan | Memegang dokumen, merasa jadi pusat pertanyaan | Cara mengurangi pertanyaan tanpa jadi penagih |
+| Anggota yang jam kerjanya berbeda | Kerja paruh waktu atau kuliah pagi | Aturan yang tidak menghukum jamnya |
+| Anggota yang sering disalahkan | Bagiannya sering "menimpa" bagian lain | Bukti bahwa masalahnya bisa di cara kerja, bukan di orang |
+
+**Objective:** pembaca memahami satu core meaning ("tandai siapa memegang bagian mana sebelum mengedit") dan mau mencobanya satu minggu, tanpa mengira ini jaminan.
+
+**TAIDA map:**
+
+| Tahap | Isi |
+|---|---|
+| **Target** | Mahasiswa dengan tugas kelompok yang berjalan |
+| **Attention** | "Pernah malam terakhir sibuk nyari file yang terbaru?" |
+| **Interest** | Satu tabel empat kolom di atas dokumen bersama |
+| **Desire** | Malam penggabungan tanpa bagian tertimpa |
+| **Action** | Coba satu minggu, lalu cerita kalau gagal |
+
+## Izin dan Batas dari Tim
+
+| Anggota | Izin | Syarat |
+|---|---|---|
+| **N** | Boleh | Angka catatannya boleh dipakai, asal tanpa nama |
+| **D** | Boleh | Jam kerjanya jangan disebut |
+| **R** | Boleh | Jangan ada tangkapan layar yang memperlihatkan nama atau riwayat revisi |
+
+Karena syarat R, gambar tabel di unggahan adalah templat kosong yang saya buat ulang, bukan tangkapan layar dokumen tim.
+
+## Public Artifact
+
+Versi yang terbit:
+
+> **Slide 1:** “Pernah malam terakhir tugas kelompok sibuk nyari ‘file yang terbaru yang mana’?”
+>
+> **Slide 2:** “Di tugas besar sebelumnya, tim kami (empat orang) mencatat empat kali bagian tertimpa dalam dua minggu, dan lima pertanyaan ‘file mana’ dalam dua malam terakhir.”
+>
+> **Slide 3:** “Yang kami ubah cuma satu: tabel di paling atas dokumen. Kolomnya bagian, pemilik, status, tenggat. Sebelum mengedit, tulis nama dulu. Jam kerja tiap anggota beda-beda, jadi kami sepakati sendiri kapan status paling lambat diisi.”
+>
+> **Slide 4:** “Hasil di tim kami: dua minggu uji tanpa bagian tertimpa, dan sampai tugas dikumpulkan riwayat revisi juga tidak mencatatnya. Ini pengalaman satu tim, bukan penelitian.”
+>
+> **Slide 5:** “Mau coba? Templat kosong ada di highlight ‘template’. Coba satu minggu. Kalau nggak jalan di tim kalian, ceritain di komentar. Itu sama berharganya.”
+
+Caption: "Catatan dari satu tugas kelompok. Angka berasal dari catatan tim kami sendiri (riwayat revisi dokumen dan chat grup), dipakai dengan izin anggota tim. Tidak mewakili mata kuliah atau kampus mana pun."
+
+## Sumber Evidence dan Kualitasnya
+
+| Klaim | Sumber | Batas |
+|---|---|---|
+| Empat kali tertimpa, lima pertanyaan "file mana" | Catatan saya dari riwayat revisi dan chat grup tugas besar 1 | Dihitung satu orang, satu tim |
+| Dua minggu uji tanpa tertimpa | Catatan N pada 19-23 Oktober dan 26 Oktober-1 November | Data N, dipakai dengan izin |
+| Sampai pengumpulan tidak tertimpa | Riwayat revisi dokumen tugas besar 2 | Tidak ada pembanding; tim yang sama sudah lebih berhati-hati |
+
+## Context-Collapse dan Reputation Check
+
+Unggahan publik bisa dibaca orang yang tidak saya bayangkan: anggota tim sendiri, dosen mata kuliah itu, adik tingkat, atau calon tempat magang. Sebelum terbit, saya membaca draf dari posisi masing-masing dan mengubah empat hal.
+
+| Draf awal | Masalah | Versi terbit |
+|---|---|---|
+| “Dulu tim gua kacau karena ada yang suka nimpa bagian orang” | Menunjuk satu anggota; R bisa dikenali teman satu angkatan | Angka kejadian, tanpa pelaku |
+| “Ada anggota yang baru bisa ngerjain tengah malem karena kerja” | Melanggar syarat D | “Jam kerja tiap anggota beda-beda” |
+| Menyebut nama mata kuliah | Bisa terbaca sebagai pernyataan tentang mata kuliah atau dosen | Dihapus |
+| “Dijamin nggak ada lagi file ketimpa” | Klaim tidak didukung | “Pengalaman satu tim, bukan penelitian” |
+
+## Response dan Correction
+
+Dalam dua hari ada tiga respons yang mengubah unggahan:
+
+1. **Komentar adik tingkat:** "Jadi ini buat ngawasin anggota yang males ya kak?" Pembacaan ini bertentangan dengan core meaning. Saya membalas, lalu menambah kalimat di caption: "Tabel ini bukan alat mengawasi. Di tim kami, gunanya supaya tidak ada yang perlu bertanya 'lu ngedit bagian mana'."
+2. **Komentar teman kelas lain:** "Nol tertimpa berarti pasti berhasil dong?" Slide 4 ternyata masih bisa dibaca terlalu kuat. Slide carousel tidak bisa diubah setelah terbit, jadi koreksinya saya tulis di caption dan di komentar yang disematkan: "Koreksi (Minggu, 15 November): nol tertimpa terjadi di satu tim yang sudah sadar masalahnya. Bisa jadi kami lebih hati-hati, bukan cuma karena tabelnya."
+3. **Pesan langsung:** "Kalau anggotanya nggak mau ngisi gimana?" Saya menjawab jujur bahwa tabel tidak memaksa siapa pun. Di tim kami tabel jalan karena koordinator dan anggota menyepakatinya dulu, dan aturannya menyesuaikan jam tiap orang. Jawaban ini saya jadikan slide baru di highlight, bukan klaim di unggahan utama.
+
+Saya juga mengirim tautan unggahan dan kedua koreksi ke grup tim. N membalas, "Bagus koreksinya, slide 4 tadi emang agak pede." Itu menjadi pemeriksaan terakhir bahwa versi publik tidak melampaui apa yang tim alami.
+
+## Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Publik dibaca sebagai tiga orang dengan context berbeda. Character saya dibatasi sebagai mahasiswa yang berbagi pengalaman, bukan ahli atau perwakilan kampus. Anggota tim diperlakukan sebagai pemilik izin atas data mereka. |
+| **Objective & state** | Satu core meaning dan satu primary action (coba satu minggu). Klaim dibatasi pada evidence satu tim; uncertainty dinyatakan di slide dan caption. |
+| **Repertoire & language** | Bahasa santai sesuai platform dan pembaca, angka konkret tanpa nama, templat kosong sebagai pengganti tangkapan layar. Ajakan bersifat undangan, termasuk mengundang cerita gagal. |
+| **Response & adaptation** | Dua komentar dan satu pesan langsung menghasilkan dua koreksi tertulis dan satu tambahan di highlight. Koreksi ditandai dengan tanggal karena slide tidak bisa diubah. |
+| **Agreement, action & relationship** | Izin tim dengan syarat masing-masing dipenuhi. Reputasi anggota dijaga lewat empat perubahan sebelum terbit. Koreksi dikonfirmasi ke tim. |
+
+## Penggunaan AI
+
+AI digunakan sebelum terbit untuk mencari klaim yang terlalu mutlak di draf lima slide. AI menandai "dijamin" di slide 4 dan menyarankan versi yang lebih hati-hati, yang saya pakai dengan perubahan. Saya menolak usulan AI untuk membuka slide 1 dengan statistik "kebanyakan tugas kelompok gagal karena komunikasi", karena saya tidak punya sumbernya. Saya juga menolak saran memakai tangkapan layar dokumen asli "agar lebih meyakinkan", karena itu melanggar syarat R. Data tim tidak saya masukkan ke AI selain angka yang memang terbit.
+
+## Feedback dan Tindak Lanjut
+
+Feedback terpenting datang dari komentar "nol tertimpa berarti pasti berhasil". Saya mengira caption sudah cukup memberi batas, tetapi pembaca memotong ke angka. Next practice saya: batas evidence ditulis di slide yang sama dengan angkanya, bukan di caption. Indikatornya, tidak ada komentar yang membaca angka sebagai jaminan.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Publik dibaca sebagai beberapa orang dengan context berbeda; character publik dibatasi dengan jelas; izin tiap anggota tim dihormati. |
+| **Objective & State** | 4 | Core meaning dan primary action jelas; TAIDA map lengkap; uncertainty dan batas evidence dinyatakan. |
+| **Repertoire, Language & AI** | 4 | Artefak sederhana tanpa membesar-besarkan; sumber dan batasnya dicatat; saran AI tanpa sumber dan yang melanggar izin ditolak. |
+| **Response & Adaptation** | 4 | Tiga respons publik menghasilkan dua koreksi bertanggal dan satu tambahan materi. |
+| **Agreement, Action & Relationship** | 4 | Syarat izin dipenuhi, reputasi anggota dijaga, dan koreksi dikonfirmasi kembali ke tim. |
+
+**Total: 20 / 20 - Lanjut**
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** - / 20
+
+**Evidence yang mendukung:**  -
+
+**Prioritas perbaikan:**  -
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
