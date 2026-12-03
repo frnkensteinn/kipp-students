@@ -1146,7 +1146,7 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1156,19 +1156,74 @@
     "objectID": "portfolio/week-14.html#konteks-performance",
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nNama diganti inisial. Ini lanjutan Minggu 12. Grup badminton teman kami (14 anggota) menjalankan uji coba bayar per datang mulai 15 November. Dalam kesepakatan Minggu 12, saya memegang pengingat bulan November, dan tunggakan Oktober diselesaikan lewat pesan pribadi, dengan keputusan keringanan tetap di tangan F karena uangnya uang F.\nPada Sabtu, 21 November 2026, saya harus menulis dua pesan:\n\nPesan pribadi kepada P. Dari tunggakan Oktober Rp 215.000, Rp 140.000 sudah kembali ke F. Sisanya Rp 75.000 dari P, yang tidak datang sejak pertengahan Oktober dan jarang membalas grup.\nRingkasan uji coba minggu pertama untuk grup, dikirim sebelum batas konfirmasi Sabtu 21.00 untuk main 22 November.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Persons, Characters, Objective, dan State",
+    "text": "Persons, Characters, Objective, dan State\n\n\n\n\n\n\n\n\n\nPerson\nCharacter dalam situasi ini\nAuthority\nState\n\n\n\n\nP\nTeman SMA; menghilang dari grup sejak pertengahan Oktober; alasannya belum diketahui\nAtas kabar dan keputusannya sendiri, termasuk mau kembali atau tidak\nTidak terlibat; belum tahu ada aturan baru\n\n\nF\nTeman yang selama ini memesan lapangan; pemilik uang yang ditunggak\nSatu-satunya yang boleh memberi keringanan\nLega karena berhenti menalangi; tidak ingin P merasa ditagih\n\n\nAnggota grup\n13 orang dengan keterlibatan berbeda\nAtas konfirmasi dan pembayarannya sendiri\nBaru menjalani satu minggu uji coba\n\n\nSaya\nPemegang pengingat bulan ini; teman P\nTidak ada atas uang F atau keputusan P\nCemas pesan ke P terbaca sebagai tagihan\n\n\n\nSebelum menulis, saya bertanya kepada F apa yang boleh saya sampaikan. Jawaban F: “Tanya kabarnya dulu. Kalau lagi susah, boleh dicicil. Kalau susah banget, bilang ke gua langsung, nanti gua pikirin.” F tidak mengatakan utangnya dihapus.\nObjective pesan ke P: P tahu ia tetap diterima di grup, dan tahu ada jalan menyelesaikan tunggakan yang tidak mempermalukan, tanpa saya menjanjikan apa pun atas nama F.\nObjective ringkasan grup: anggota tahu hasil minggu pertama secara jujur dan ingat batas konfirmasi, tanpa ada nama yang disebut.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#peran-ai-yang-dipilih",
+    "href": "portfolio/week-14.html#peran-ai-yang-dipilih",
+    "title": "AI-Mediated Communication Design",
+    "section": "Peran AI yang Dipilih",
+    "text": "Peran AI yang Dipilih\n\n\n\n\n\n\n\n\n\nTugas\nPeran AI\nAlasan\nTanggung jawab saya\n\n\n\n\nPesan pribadi ke P\nCoach: memberi umpan balik atas draf saya, tidak menulis ulang\nRelasinya personal dan sensitif; suara harus suara saya\nMenulis draf, memutuskan apa yang diubah, mengirim sendiri\n\n\nRingkasan grup\nCopilot: membuat draf dari data total\nIsinya informasi rutin dan tidak personal\nMemeriksa angka, meminta F meninjau, mengirim\n\n\nMembalas P bila ia menjawab\nTidak digunakan\nPercakapan harus antara teman, dan keputusan keringanan milik F\nMembalas sendiri dan meneruskan ke F\n\n\nMenentukan keringanan atau aturan grup\nTidak digunakan\nBukan authority saya, apalagi AI\nF dan grup\n\n\n\nPeran Delegate (AI mengirim atau membalas atas nama saya) dan Mediator (AI menengahi saya dengan P) sengaja tidak dipakai.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-output-dan-human-revision-pesan-ke-p",
+    "href": "portfolio/week-14.html#prompt-output-dan-human-revision-pesan-ke-p",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt, Output, dan Human Revision: Pesan ke P",
+    "text": "Prompt, Output, dan Human Revision: Pesan ke P\nDraf awal saya:\n\n“P, apa kabar? Lama nggak main. Btw soal sewa Oktober masih ada 75 ribu ke F, kapan bisa transfer? Kalau lagi repot nggak apa-apa.”\n\nPrompt (Coach):\n\n“Ini draf pesan saya untuk [teman] yang sudah sebulan tidak ikut main badminton dan masih punya sisa bayar sewa lapangan kepada [teman lain]. Saya ingin dia merasa tetap diterima, bukan ditagih. Tunjukkan bagian yang bisa terdengar menagih, menyalahkan, atau memaksa. Jangan tulis ulang pesannya. Jangan menambahkan janji yang tidak ada di draf.”\n\nRingkasan output AI dan keputusan saya:\n\n\n\n\n\n\n\n\nUmpan balik AI\nKeputusan\nAlasan\n\n\n\n\n“Btw” membuat kabar terdengar hanya basa-basi sebelum tagihan\nDiterima: kabar dan sewa dipisah menjadi dua paragraf\nSesuai objective\n\n\n“Kapan bisa transfer” mengasumsikan P mampu bayar sekarang\nDiterima dengan perubahan: diganti pilihan, bukan pertanyaan waktu\nPilihan cicil memang dari F\n\n\nUsul menambah “F sudah ikhlas kalau kamu tidak bisa bayar”\nDitolak\nF tidak pernah mengatakan itu; melampaui authority saya\n\n\nUsul menambah “kami semua kangen kamu”\nDiubah menjadi “gua kangen main bareng”\nSaya tidak bisa bicara atas nama 13 orang\n\n\nUsul menyebut aturan baru dan nomor rekening di pesan yang sama\nDitolak\nMembuat pesan pertama terasa seperti tagihan; cukup jika P bertanya\n\n\n\nPesan yang saya kirim pukul 14.20:\n\n“P, apa kabar? Udah lama nggak keliatan di lapangan, gua kangen main bareng. Sekarang sistem bayarnya udah ganti, jadi kalau mau balik, tinggal konfirmasi di grup.\nSatu lagi, soal sewa Oktober masih ada sisa 75 ribu ke F. F bilang boleh dicicil, nggak harus sekaligus. Kalau lagi susah, bisa langsung ngobrol sama F, nggak usah lewat grup. Nggak usah buru-buru dijawab.”\n\nP membalas pukul 20.05: “Sori baru bales, lagi ngurus kerjaan sambilan. Gua bisa nyicil 25 ribu tiap minggu sampe lunas. Minggu depan gua ikut main.” Saya meneruskan tawaran itu ke F tanpa menjawab atas nama F. F setuju dan membalas P langsung.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-output-dan-human-revision-ringkasan-grup",
+    "href": "portfolio/week-14.html#prompt-output-dan-human-revision-ringkasan-grup",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt, Output, dan Human Revision: Ringkasan Grup",
+    "text": "Prompt, Output, dan Human Revision: Ringkasan Grup\nPrompt (Copilot):\n\n“Buat ringkasan maksimal 60 kata untuk grup WhatsApp teman badminton. Data minggu pertama uji coba: 10 konfirmasi dan transfer sebelum batas, Rp 32.000 per orang, talangan Rp 0, satu slot dioper, nol batal tanpa pengganti. Grup berisi 14 anggota, kas cadangan Rp 20.000 per anggota. Jangan sebut nama. Jangan menyimpulkan uji coba berhasil. Ingatkan batas konfirmasi Sabtu 21.00.”\n\nOutput AI:\n\n“Uji coba minggu pertama sukses besar! 10 orang disiplin konfirmasi, talangan nol, kas cadangan sudah terkumpul Rp 280.000. Terima kasih semua anggota yang tertib. Yuk pertahankan, jangan lupa konfirmasi Sabtu jam 21.00!”\n\n\n\n\n\n\n\n\n\nOutput AI\nRevisi\nAlasan\n\n\n\n\n“Sukses besar”\n“Minggu pertama jalan”\nSatu minggu belum bukti; melanggar instruksi prompt\n\n\n“Kas cadangan Rp 280.000”\n“Rp 240.000”\nAI menghitung 14 x Rp 20.000; F mengecek, yang sudah membayar baru 12 orang\n\n\n“Anggota yang tertib”\nDihapus\nMenyiratkan ada yang tidak tertib; bisa terbaca menyindir\n\n\nAjakan “pertahankan”\nDiganti dengan cek tengah 29 November\nMemberi alasan konkret, bukan tekanan\n\n\n\nVersi terkirim pukul 16.40, setelah F meninjau angka:\n\n“Update uji coba minggu pertama: 10 orang konfirmasi dan transfer sebelum batas, talangan nol rupiah, satu slot dioper. Kas cadangan Rp 240.000. Masih satu minggu, jadi kita lihat lagi di cek tengah Minggu 29 November. Konfirmasi buat besok paling lambat malam ini jam 21.00.”",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, Authority, dan Risk Review",
+    "text": "Privacy, Authority, dan Risk Review\n\n\n\n\n\n\n\nRisiko\nPemeriksaan\n\n\n\n\nPrivacy\nNama P dan F diganti placeholder di prompt; tangkapan layar chat dan nomor rekening tidak dimasukkan ke AI; hanya angka total untuk ringkasan grup\n\n\nProfiling\nSaya tidak meminta AI menebak alasan P menghilang. Dugaan soal kondisi orang lain tidak diserahkan ke model\n\n\nManipulation\nSaya menolak kalimat yang bisa membuat P merasa bersalah agar cepat membayar\n\n\nDependency\nAI hanya diminta memberi umpan balik, tidak diminta menulis ulang atau mengirim pesan ke P\n\n\nAuthority error\nAI dua kali melampaui authority: “F sudah ikhlas” dan angka kas. Keduanya ditangkap karena saya memeriksa ke F",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Alasan Tidak Menggunakan Lebih Banyak AI",
+    "text": "Alasan Tidak Menggunakan Lebih Banyak AI\n\nPesan ke P adalah percakapan antara teman. Kalau AI yang menulis, P menerima kehangatan yang bukan milik saya.\nVolume pesannya kecil. Menulis sendiri tidak lebih lama dari memeriksa tulisan AI.\nBalasan P memuat informasi pribadi tentang pekerjaannya. Balasan itu tidak saya masukkan ke AI.\nKeputusan keringanan dan aturan grup punya pemilik yang jelas: F dan grup.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1178,8 +1233,8 @@
     "objectID": "portfolio/week-14.html#analisis-komunikasi",
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nP, F, grup, dan saya dibedakan dari sisi character, authority, dan state. Authority F atas uang dicek sebelum menulis, dan batas saya dinyatakan.\n\n\nObjective & state\nDua pesan dengan objective berbeda: relasi dulu untuk P, informasi jujur untuk grup. State P yang tidak diketahui tidak ditebak.\n\n\nRepertoire & language\nPeran AI dipilih per tugas (Coach, Copilot, tidak digunakan). Prompt memuat batas. Revisi dapat dibandingkan baris per baris dengan alasannya.\n\n\nResponse & adaptation\nUmpan balik AI mengubah struktur pesan ke P. Pemeriksaan F mengoreksi angka kas. Balasan P diteruskan ke F, bukan dijawab sendiri.\n\n\nAgreement, action & relationship\nKesepakatan cicilan dibuat langsung antara P dan F. Relationship ownership tetap pada manusia. P menyatakan akan ikut main minggu berikutnya, dan tunggakannya tidak dibahas di grup.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1245,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan sebagai coach untuk draf pesan pribadi dan sebagai copilot untuk ringkasan grup, dengan prompt, output, dan revisi yang tercatat di atas. Saya menolak tiga output AI: klaim bahwa F sudah ikhlas, pernyataan atas nama seluruh grup, dan “sukses besar” beserta angka kas yang salah. AI tidak dipakai untuk membalas P, menebak alasan P menghilang, atau memutuskan keringanan. Data pribadi, tangkapan layar, dan nomor rekening tidak dimasukkan ke AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1200,8 +1255,8 @@
     "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback terpenting datang dari F saat meninjau ringkasan grup: “angka kasnya kok gede?” AI menghitung dari aturan, bukan dari kenyataan, dan saya hampir mengirimnya. Next practice saya: setiap angka dari AI dicek ke orang yang memegang datanya sebelum dikirim. Indikatornya, tidak ada koreksi angka setelah pesan terkirim.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1267,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPersons dan authority dibedakan; batas saya dan authority F atas uang dijaga.\n\n\nObjective & State\n4\nObjective berbeda untuk dua pesan; state P yang tidak diketahui tidak ditebak.\n\n\nRepertoire, Language & AI\n4\nPeran AI dipilih dan dibatasi per tugas; prompt, output, dan revisi dapat dibandingkan; output yang melampaui authority ditolak.\n\n\nResponse & Adaptation\n4\nUmpan balik AI dan pemeriksaan F mengubah isi pesan; balasan P diteruskan ke pemilik keputusan.\n\n\nAgreement, Action & Relationship\n4\nKesepakatan cicilan dibuat langsung antara P dan F; privacy, manipulation, dan dependency diperiksa; alasan tidak memakai AI lebih jauh jelas.\n\n\n\nTotal: 20 / 20 - Lanjut\n\nAssessment Dosen\nSkor: - / 20\nEvidence yang mendukung: -\nPrioritas perbaikan: -\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1245,7 +1300,7 @@
     "href": "portfolio/week-12.html#evidence-wajib",
     "title": "Community Communication Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1255,19 +1310,85 @@
     "objectID": "portfolio/week-12.html#konteks-performance",
     "href": "portfolio/week-12.html#konteks-performance",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nNama diganti inisial. Saya ikut grup badminton berisi 14 teman, campuran teman SMA dan teman kuliah, yang main setiap Minggu pukul 16.00-18.00 di lapangan sewaan. Kami menyewa dua lapangan, Rp 160.000 per lapangan untuk dua jam, jadi Rp 320.000 per minggu. Selama ini F yang memesan lapangan dan membayar di muka, lalu biaya dibagi rata kepada yang datang dan ditransfer ke F setelah main.\nSepanjang Oktober (4, 11, 18, dan 25 Oktober), F menalangi Rp 1.280.000. Per 1 November masih ada Rp 215.000 yang belum kembali kepadanya. Di grup WhatsApp tercatat sembilan kali batal kurang dari tiga jam sebelum main, sementara rata-rata yang datang sembilan orang. F tidak pernah mengeluh di grup, tetapi pada Minggu, 1 November, ia menulis “minggu depan gua nggak bisa nalangin dulu ya”. Itu pertama kalinya ia bicara soal uang. Untuk main 8 November, F tetap memesan lapangan, tetapi meminta transfer sebelum main. Sebelas orang mentransfer Rp 30.000 pada Sabtu malam, sehingga F tidak menalangi. Cara darurat itulah yang membuat diskusi ini perlu.\nDiskusi berlangsung Minggu, 8 November 2026, pukul 18.10 setelah main, di warung dekat lapangan, selama sekitar 35 menit. Hadir 11 dari 14 anggota. Tiga yang tidak hadir sudah menitipkan pendapat lewat pesan sebelum diskusi. Saya mengusulkan diskusi ini dan menjadi fasilitator, tetapi saya juga anggota yang ikut membayar.\nObjective saya: grup memilih cara bayar yang tidak lagi bergantung pada satu orang, tanpa membuat anggota yang jarang datang atau yang sedang sulit keuangan merasa disingkirkan. Objective yang bersaing: menyelesaikan masalah uang tanpa mempermalukan siapa pun yang masih menunggak, dan menjaga suasana grup yang dasarnya pertemanan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#community-person-map",
+    "href": "portfolio/week-12.html#community-person-map",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Community Person Map",
+    "text": "Community Person Map\nSaya memetakan orang, bukan kubu. Dua orang yang posisinya sama bisa punya alasan yang sangat berbeda.\n\n\n\n\n\n\n\n\n\n\nPerson\nFact yang dibawa\nStory\nValue\nPosition awal\n\n\n\n\nF (memesan dan menalangi)\nMenalangi Rp 1.280.000 di Oktober; Rp 215.000 belum kembali\n“Kalau gua berhenti nalangin, grup bubar”\nTanggung jawab, tidak enak menagih teman\nBelum menyatakan, hanya “nggak bisa nalangin dulu”\n\n\nK (kerja shift di minimarket)\nJadwal shift keluar tiap Jumat dan kadang ditukar mendadak; termasuk yang beberapa kali batal\n“Gua dianggap nggak serius”\nIngin tetap ikut walau jadwal tidak pasti\nBayar per datang, tanpa denda batal\n\n\nS (paling rutin datang)\nDatang di keempat Minggu Oktober\n“Yang rutin selalu nombok kalau yang lain batal”\nKepastian dan keteraturan\nIuran bulanan rata\n\n\nH (jarang datang)\nDatang dua kali di Oktober\n“Bulanan itu rugi buat yang jarang”\nBayar sesuai pakai\nBayar per datang\n\n\nT (baru bergabung September)\nDua kali telat transfer di Oktober\nBelum mengatakan apa pun di awal\nBelum terlihat\nBelum ada\n\n\nSaya\nDatang tiga kali di Oktober\n“Masalahnya di satu orang yang nanggung”\nBeban adil\nBelum menentukan\n\n\n\nPower di grup tidak sama. F punya kontak lapangan dan selama ini memegang uang, sehingga keputusan praktis bergantung padanya. S paling lama ikut dan suaranya paling didengar. T anggota paling baru dan paling sungkan. Ada juga satu anggota yang belum datang sejak pertengahan Oktober dan masih punya tunggakan. Soal itu sengaja tidak saya bahas di forum.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#tiga-frames",
+    "href": "portfolio/week-12.html#tiga-frames",
+    "title": "Community Communication Challenge",
+    "section": "Tiga Frames",
+    "text": "Tiga Frames\nSaya membuka dengan menyampaikan bahwa ada beberapa cara melihat masalah yang sama. Saya meminta grup menambah atau membantah, bukan memilih salah satu.\n\n\n\n\n\n\n\n\nFrame\nRumusan yang saya sampaikan\nRespons\n\n\n\n\nKeadilan biaya\n“Yang main, yang bayar sesuai pemakaian”\nH dan K setuju; S mengingatkan bahwa yang batal tetap membuat lapangan terbayar\n\n\nBeban satu orang\n“Jangan ada satu orang yang nanggung duit semua orang”\nSemua mengangguk; F diam, lalu bilang “bukan cuma duitnya, nagihnya yang nggak enak”\n\n\nGrup tetap jalan\n“Yang jarang datang tetap merasa diajak, bukan didenda”\nT pertama kali bicara di sini\n\n\n\nFrame kedua paling membuka percakapan. Frame itu tidak menjadikan siapa pun pihak yang salah, dan F akhirnya menyebut kebutuhannya sendiri.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#enam-options",
+    "href": "portfolio/week-12.html#enam-options",
+    "title": "Community Communication Challenge",
+    "section": "Enam Options",
+    "text": "Enam Options\n\n\n\n\n\n\n\n\n\nOpsi\nIsi\nKelebihan\nKekurangan\n\n\n\n\n1\nIuran bulanan rata untuk 14 anggota\nPasti, F tidak menalangi\nRp 80.000 x 14 = Rp 1.120.000, kurang dari Rp 1.280.000 sebulan; memberatkan yang jarang datang\n\n\n2\nBayar per datang: konfirmasi dan transfer paling lambat Sabtu 21.00; batal setelahnya tetap bayar\nBiaya sesuai pemakaian; uang masuk sebelum main\nMemberatkan yang jadwalnya tidak pasti\n\n\n3\nSewa satu lapangan saja\nBiaya turun separuh\nDelapan orang lebih harus bergantian lama\n\n\n4\nCampuran: anggota tetap bulanan, sisanya per datang\nCocok untuk S dan H sekaligus\nPerhitungan rumit, perlu pencatat\n\n\n5\nPemesanan dan talangan bergilir tiap bulan\nBeban F berpindah\nMasalah talangan tetap ada, hanya pindah orang\n\n\n6\nKas cadangan Rp 20.000 sekali per anggota\nMenutup selisih tanpa menalangi\nTidak menyelesaikan masalah batal\n\n\n\nSaya tidak membuka dengan voting. Sebelum menghitung, setiap yang hadir bicara satu kali bergiliran, mulai dari yang paling jarang bicara.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#deliberation-evidence",
+    "href": "portfolio/week-12.html#deliberation-evidence",
+    "title": "Community Communication Challenge",
+    "section": "Deliberation Evidence",
+    "text": "Deliberation Evidence\n\nK: “Gua bukan nggak serius. Shift gua keluar Jumat, terus kadang ada yang minta tuker Sabtu malem. Kalau batal setelah jam sembilan tetep bayar, gua bisa bayar buat main yang nggak gua mainin.”\nS: “Tapi lapangannya tetep kebayar, K. Yang nombok siapa?”\nK: “Iya, gua ngerti. Makanya gua nggak minta gratis.”\nSaya: “Kalau yang batal bisa ngoper slot-nya ke orang lain di grup, masih jadi masalah buat lu, S?”\nS: “Kalau ada yang gantiin, ya nggak.”\nT: “Boleh ngomong? Gua telat transfer dua kali itu karena nggak tau nomor rekening F. Gua sungkan nanya, takut dikira nggak mau bayar.”\nF: “Ya ampun, harusnya gua pin.”\nH: “Bulanan gua tetep keberatan. Oktober gua cuma dua kali.”\nS: “Bulanan dinaikin aja jadi sembilan puluh dua ribu, pas buat sebulan.”\nSaya: “Itu menutup biaya, tapi H sama dua orang lain yang jarang bakal bayar lebih dari yang mereka pakai. Bisa kita coba opsi 2 dulu dengan oper slot, ditambah kas cadangan, lalu bulanan jadi pembanding di review?”\nS: “Gua tetep lebih suka bulanan. Tapi yaudah, coba.”\n\nRespons K mengubah opsi 2. Aturan “batal tetap bayar” saya tambah dengan “kecuali slot dioper ke anggota lain”. Respons T menghasilkan satu tindakan kecil yang tidak ada di daftar opsi: aturan dan nomor rekening disematkan di deskripsi grup.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#sufficient-agreement-dan-dissent",
+    "href": "portfolio/week-12.html#sufficient-agreement-dan-dissent",
+    "title": "Community Communication Challenge",
+    "section": "Sufficient Agreement dan Dissent",
+    "text": "Sufficient Agreement dan Dissent\nUji coba yang diusulkan: opsi 2 dengan oper slot, ditambah opsi 6.\n\nSetuju: 8 dari 11 yang hadir, termasuk F, K, T, dan saya.\nAbstain: 2, termasuk H, yang setuju per datang tetapi tidak suka kas cadangan.\nMenolak: 1, yaitu S, yang tetap memilih iuran bulanan.\n\nPenolakan S saya tulis di ringkasan beserta alasannya, dan iuran bulanan dijadikan pembanding saat review. Tiga anggota yang tidak hadir menerima ringkasan pada Minggu malam dan diberi waktu menyampaikan keberatan sampai Rabu, 11 November, pukul 21.00.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#safeguards",
+    "href": "portfolio/week-12.html#safeguards",
+    "title": "Community Communication Challenge",
+    "section": "Safeguards",
+    "text": "Safeguards\n\n\n\n\n\n\n\nRisiko\nSafeguard\n\n\n\n\nNama yang telat bayar atau masih menunggak jadi bahan omongan\nTidak ada daftar nama di grup; pengingat dikirim lewat pesan pribadi\n\n\nF tetap menjadi penagih\nPengingat bulan November dipegang saya, bukan F\n\n\nTunggakan Oktober dibahas terbuka\nDiselesaikan lewat pesan pribadi; keputusan soal keringanan tetap milik F, karena uangnya uang F\n\n\nAnggota yang sedang kesulitan uang mundur diam-diam\nBoleh bilang kepada saya secara pribadi, tidak perlu menjelaskan di grup\n\n\nSelisih pembulatan atau satu orang batal tanpa pengganti\nDitutup dari kas cadangan, bukan dari F\n\n\nAturan terlupa\nDitulis di deskripsi grup bersama nomor rekening F",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#collective-action-dan-review-plan",
+    "href": "portfolio/week-12.html#collective-action-dan-review-plan",
+    "title": "Community Communication Challenge",
+    "section": "Collective Action dan Review Plan",
+    "text": "Collective Action dan Review Plan\n\n\n\n\n\n\n\nHal\nIsi\n\n\n\n\nAturan uji coba\nKonfirmasi dan transfer paling lambat Sabtu 21.00. Biaya = Rp 320.000 dibagi jumlah konfirmasi, dibulatkan ke atas ke ribuan, selisihnya masuk kas. Batal setelah batas tetap bayar, kecuali slot dioper\n\n\nPeriode uji coba\n15, 22, dan 29 November serta 6 Desember 2026\n\n\nOwner\nF: memesan lapangan dan mengecek mutasi Sabtu 21.00. Saya: memperbarui deskripsi grup Senin, 9 November, dan mengirim pengingat pribadi. Kas cadangan dicatat terbuka di catatan grup, hanya totalnya\n\n\nUkuran\nF menalangi Rp 0 tiap minggu; batal tanpa pengganti; jumlah yang datang\n\n\nCek tengah\nMinggu, 29 November, setelah main\n\n\nReview\nMinggu, 6 Desember, setelah main: dibandingkan dengan opsi bulanan usulan S\n\n\n\nEvidence action yang sudah ada:\n\nSenin, 9 November: deskripsi grup diperbarui dengan aturan, batas waktu, dan nomor rekening F.\nRabu, 11 November, 21.00: tidak ada keberatan dari tiga anggota yang tidak hadir. Satu menanyakan apakah boleh ikut sesekali, dan jawabannya ya, dengan aturan yang sama.\nSabtu, 14 November, 21.00: 10 orang konfirmasi dan transfer, Rp 32.000 per orang. F menalangi Rp 0.\nMinggu, 15 November: 10 orang datang. K mengoper slot-nya ke anggota lain karena tukar shift, dan tidak ada yang batal tanpa pengganti.\n\nSatu minggu belum cukup untuk menyimpulkan uji coba berhasil. Saya mencatatnya sebagai awal, bukan hasil.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1277,8 +1398,8 @@
     "objectID": "portfolio/week-12.html#analisis-komunikasi",
     "href": "portfolio/week-12.html#analisis-komunikasi",
     "title": "Community Communication Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nAnggota dipetakan sebagai orang dengan fact, story, value, dan position sendiri, bukan kubu “rajin” dan “jarang”. Power F (uang dan kontak lapangan), S (senioritas), dan T (paling baru) dibaca dan diberi ruang berbeda.\n\n\nObjective & state\nMasalah uang dipisahkan dari rasa malu. Tujuan grup tetap jalan bersaing dengan keadilan biaya. Uncertainty: satu minggu uji coba belum bukti.\n\n\nRepertoire & language\nTiga frames tanpa pihak yang disalahkan; enam options dengan hitungan yang terlihat; giliran bicara dari yang paling jarang bicara.\n\n\nResponse & adaptation\nCerita K menambah aturan oper slot; pengakuan T menambah deskripsi grup; hitungan opsi 1 mengubah usul S menjadi pembanding di review.\n\n\nAgreement, action & relationship\nSufficient agreement dengan dissent S tercatat, safeguard privasi, owner, ukuran, cek tengah, dan review. Peran penagih dipindahkan dari F.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,7 +1410,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan setelah diskusi untuk memeriksa apakah ringkasan saya kehilangan keberatan seseorang. AI menemukan bahwa versi awal saya tidak menyebut abstain H. Saya menolak usulan AI untuk memasang daftar “yang sudah dan belum bayar” di grup demi transparansi, karena itu bertentangan dengan safeguard yang disepakati dan bisa mempermalukan anggota yang sedang kesulitan. Saya juga menolak rekomendasi AI untuk langsung memilih iuran bulanan, karena hitungannya tidak menutup biaya sebulan. Nama dan nominal per orang tidak saya masukkan ke AI, hanya angka total.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1299,8 +1420,8 @@
     "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback terpenting datang dari F: yang berat bukan hanya uangnya, tetapi menagih teman. Itu mengubah fokus saya dari aturan bayar ke siapa yang memegang pengingat. Next practice saya: sebelum menyusun opsi, saya bertanya kepada orang yang paling menanggung masalah, bagian mana yang paling berat baginya. Indikatornya, opsi yang dipilih mengurangi beban yang ia sebut, bukan beban yang saya kira.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1432,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nCommunity dipetakan per orang dengan fact, story, value, dan position; power F, S, dan T dibaca dan diberi ruang.\n\n\nObjective & State\n4\nObjective bersaing (uang, malu, kebersamaan) dikelola; uncertainty uji coba dinyatakan.\n\n\nRepertoire, Language & AI\n4\nTiga frames, enam options dengan hitungan, giliran bicara; output AI yang melanggar privasi dan salah hitung ditolak.\n\n\nResponse & Adaptation\n4\nCerita K dan T mengubah aturan uji coba dan menambah tindakan baru.\n\n\nAgreement, Action & Relationship\n4\nSufficient agreement, dissent S, safeguard, owner, ukuran, cek tengah, dan review tercatat; peran penagih berpindah dari F.\n\n\n\nTotal: 20 / 20 - Lanjut\n\nAssessment Dosen\nSkor: - / 20\nEvidence yang mendukung: -\nPrioritas perbaikan: -\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1960,7 +2081,7 @@
     "href": "portfolio/index.html",
     "title": "Indeks Portfolio",
     "section": "",
-    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.\n\n\n\n\n\n\nTipButuh contoh?\n\n\n\nLihat contoh portfolio lengkap untuk Minggu 1–15. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Urut berdasar\n      Default\n      \n        Evidence\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nMinggu\n\n\n\nEvidence\n\n\n\nStatus\n\n\n\nSelf\n\n\n\nAssessor\n\n\n\n\n\n\n\n\n1\n\n\nCharacter Map\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n2\n\n\nIntra-Self Communication Journal\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n3\n\n\nRelationship Conversation\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n4\n\n\nFive-Language Translation Portfolio\n\n\nSiap dinilai\n\n\n20/20\n\n\n-\n\n\n\n\n\n\n5\n\n\nProfessional Discovery Interview\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n6\n\n\nTarget–Attention Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n7\n\n\nProblem–Solution Interest Pitch\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n8\n\n\nPortfolio Minggu 8 - UTS KIPP\n\n\nSiap dinilai\n\n\n-\n\n\n-\n\n\n\n\n\n\n9\n\n\nDesire-State Communication\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n10\n\n\nAction & Agreement Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n11\n\n\nMulti-Person Negotiation Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n12\n\n\nCommunity Communication Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n13\n\n\nPublic Contribution Challenge\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n14\n\n\nAI-Mediated Communication Design\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\n15\n\n\nCapstone Performance Portfolio\n\n\nBelum dimulai\n\n\n—\n\n\n—\n\n\n\n\n\n\nTidak ada yang cocok\n Kembali ke atas",
+    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.\n\n\n\n\n\n\nTipButuh contoh?\n\n\n\nLihat contoh portfolio lengkap untuk Minggu 1–15. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.\n\n\n\n\n\n\n\n\n   \n    \n    \n      Urut berdasar\n      Default\n      \n        Evidence\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nMinggu\n\n\n\nEvidence\n\n\n\nStatus\n\n\n\nSelf\n\n\n\nAssessor\n\n\n\n\n\n\n\n\n1\n\n\nCharacter Map\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n2\n\n\nIntra-Self Communication Journal\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n3\n\n\nRelationship Conversation\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n4\n\n\nFive-Language Translation Portfolio\n\n\nSiap dinilai\n\n\n20/20\n\n\n-\n\n\n\n\n\n\n5\n\n\nProfessional Discovery Interview\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n6\n\n\nTarget–Attention Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n7\n\n\nProblem–Solution Interest Pitch\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n8\n\n\nPortfolio Minggu 8 - UTS KIPP\n\n\nSiap dinilai\n\n\n-\n\n\n-\n\n\n\n\n\n\n9\n\n\nDesire-State Communication\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n10\n\n\nAction & Agreement Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n11\n\n\nMulti-Person Negotiation Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n12\n\n\nCommunity Communication Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n13\n\n\nPublic Contribution Challenge\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n14\n\n\nAI-Mediated Communication Design\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\n15\n\n\nCapstone Performance Portfolio\n\n\nSiap dinilai\n\n\n20/20\n\n\n - \n\n\n\n\n\n\nTidak ada yang cocok\n Kembali ke atas",
     "crumbs": [
       "Beranda",
       "Indeks Portfolio"
@@ -6384,7 +6505,7 @@
     "href": "portfolio/week-11.html#evidence-wajib",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 11 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nStakeholder person map dan multi-state TAIDA.\nPosition–interest analysis, common ground, dan options.\nNegotiation evidence, agreement/dissent, dan relationship review.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6394,19 +6515,85 @@
     "objectID": "portfolio/week-11.html#konteks-performance",
     "href": "portfolio/week-11.html#konteks-performance",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nNama diganti inisial. Ini lanjutan Minggu 6-10 dengan tim tugas besar saya: N (koordinator), D (kerja paruh waktu), dan R. Pada Minggu 10 kami sepakat menjalankan minggu uji tabel pemilik bagian pada 26 Oktober sampai 1 November untuk bab 3 dan 4, dengan review pada Minggu, 1 November 2026, pukul 19.30. Review itu berlangsung lewat panggilan video. Rencananya 15 menit, tetapi berjalan 35 menit karena di tengah review muncul masalah yang lebih besar: pembagian sisa pekerjaan sebelum tenggat Jumat, 13 November 2026.\nSisa pekerjaan ada tiga: bab 5 (analisis dan penutup), slide presentasi, dan penggabungan akhir. Kali ini R hadir untuk pertama kalinya dalam pembicaraan tentang cara kerja, jadi ada empat orang dengan jadwal dan kepentingan yang berbeda.\nObjective saya: kesepakatan pembagian sisa pekerjaan yang bisa dijalankan keempat orang, tanpa mengulang malam penggabungan seperti tugas besar 1. Objective yang bersaing: saya juga anggota yang punya bagian, jadi saya tidak netral; saya ingin beban adil, tetapi tidak ingin terlihat mengatur karena koordinatornya N. Uncertainty terbesar: apakah persetujuan yang muncul cepat benar-benar persetujuan.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
+    "objectID": "portfolio/week-11.html#hasil-minggu-uji",
+    "href": "portfolio/week-11.html#hasil-minggu-uji",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Hasil Minggu Uji",
+    "text": "Hasil Minggu Uji\nN membuka dengan catatannya. Ukuran review berasal dari kesepakatan Minggu 10.\n\n\n\n\n\n\n\n\nUkuran\nTarget\nHasil 26 Oktober - 1 November\n\n\n\n\nBagian tertimpa\nNol\nNol\n\n\nPertanyaan “file mana” di grup\nNol\nSatu, dari R pada Kamis malam\n\n\nLama mengisi status\nTidak lebih dari semenit\nRata-rata sekitar 45 detik\n\n\nD terlambat mengisi status\nTidak lebih dari dua kali\nSatu kali\n\n\n\nSatu ukuran tidak tercapai. Pertanyaan “file mana” muncul sekali karena R membuka salinan lama yang tersimpan di ponselnya. Kami tidak menganggapnya tercapai. Solusinya kecil: tautan dokumen induk disematkan di grup, dan ukuran ini dicek lagi di review berikutnya.\nSatu temuan di luar ukuran: R tidak pernah mengisi status pagi. R mengisi status bagian 4.3 pada malam berikutnya, saat ia mulai bekerja lagi, sehingga statusnya selalu tertinggal satu hari. Akibatnya, saat checkpoint Rabu siang, baris R masih menunjukkan status Senin, dan N tidak tahu apakah bagian 4.3 sudah bergerak.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Stakeholder Person Map dan Multi-State TAIDA",
+    "text": "Stakeholder Person Map dan Multi-State TAIDA\n\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter dan situasi\nObjective\nConstraint\nAuthority\nState TAIDA\n\n\n\n\nN\nKoordinator, teliti, tidak mau jadi penagih\nPenggabungan tidak menumpuk di malam terakhir\nIkut menulis bab 5; menanggung kesan “yang ngatur”\nDokumen induk, pembagian bagian, jadwal gabung\nAction: sudah menjalankan tabel dua minggu\n\n\nD\nPaling pendiam di panggilan; kerja di kedai Senin-Kamis pukul 17.00-22.00\nBagian yang bisa selesai di luar jam kerja\nHanya Jumat sampai Minggu yang longgar\nWaktu dan bagiannya sendiri\nDesire: mau memakai tabel asal jam cocok\n\n\nR\nPaling banyak bicara; kuliah pagi, produktif malam\nBagian yang bisa dikerjakan sendiri tanpa menunggu orang lain\nTidak bisa mengisi status pagi\nBagiannya sendiri dan persetujuannya terhadap aturan\nInterest: memakai tabel, ragu dengan aturan jam\n\n\nSaya\nAnggota sekaligus pengusul tabel\nBeban adil dan kesepakatan yang jelas\nTidak berwenang membagi tugas; bukan pihak netral\nBagian saya sendiri\nAction\n\n\n\nSaya mencatat dua ketimpangan power. N memegang dokumen dan jadwal, sehingga usulnya cenderung langsung diikuti. Di panggilan, R paling cepat dan paling sering bicara, sedangkan D paling jarang. Ketimpangan kedua ini yang paling saya waspadai, karena D yang constraint-nya paling keras.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#position-dan-interest",
+    "href": "portfolio/week-11.html#position-dan-interest",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Position dan Interest",
+    "text": "Position dan Interest\n\n\n\n\n\n\n\n\nPerson\nPosition yang diucapkan\nInterest di baliknya\n\n\n\n\nN\n“Semua bagian bab 5 selesai Senin, 9 November, biar gua gabung Selasa.”\nAda jeda sebelum tenggat, dan N tidak menggabung sendirian di malam terakhir\n\n\nR\n“Gua ambil slide aja. Status gua isi malem, jangan disuruh pagi.”\nBekerja di jam produktifnya, dan bagian yang tidak bergantung pada orang lain\n\n\nD\n“Oke, Senin.” (lalu dikoreksi menjadi “Minggu aja deh, kalau boleh.”)\nTidak menulis di hari kerja, dan tidak dicap paling lambat\n\n\nSaya\n“Bab 5 dibagi tiga, slide satu orang.”\nBeban kira-kira sama dan tidak ada yang tertinggal\n\n\n\nCommon ground yang saya rangkum dan dikonfirmasi keempatnya: tidak ada yang mau mengulang malam terakhir tugas besar 1, dan semua setuju bab 5 harus siap sebelum slide difinalkan.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#negotiation-evidence",
+    "href": "portfolio/week-11.html#negotiation-evidence",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Negotiation Evidence",
+    "text": "Negotiation Evidence\n\nN: “Usul gua: bab 5 dibagi tiga, kumpul semua Senin 9 November jam sembilan malem. Selasa gua gabung. Gimana?”\nR: “Oke. Tapi gua slide aja ya, jangan bab 5. Dan status jangan pagi, gua kuliah jam tujuh.”\nD: “Oke, Senin.”\nSaya: “Sebentar, sebelum dianggap sepakat. D, Senin itu lu masuk kerja kan? Realistis nggak buat lu, atau tadi oke karena yang lain udah oke?”\nD: “…Sebenernya nggak. Senin gua pulang jam sepuluh. Kalau boleh, bagian gua gua kelarin Minggu, 8 November. Malah lebih cepet sehari.”\nN: “Lebih cepet malah bagus. Kenapa tadi bilang oke?”\nD: “Ya biar cepet aja.”\nR: “Berarti beres kan? D Minggu, yang lain Senin.”\nSaya: “Hampir. Sisa satu: status R. Kemarin Rabu siang baris R masih status kemarin. N, yang lu butuhin sebenernya statusnya pagi, atau statusnya kebaca sebelum checkpoint?”\nN: “Kebaca sebelum gua ngecek. Gua ngeceknya jam dua belas.”\nR: “Kalau gitu gua isi malem itu juga, abis ngerjain, paling telat jam sebelas. Jangan nunggu besok malemnya lagi. Kan tetep kebaca sebelum jam dua belas.”\nN: “Bisa sih. Tapi gua nggak suka aturannya beda-beda tiap orang. Nanti yang lain ikut minta.”\nD: “Gua tetep pagi aja, nggak apa-apa.”\nSaya: “Jadi ada dua pilihan buat aturan status, dan N belum setuju sama yang kedua. Gua catat dua-duanya dulu.”\n\nAda satu momen yang saya koreksi sendiri. Saat D menjelaskan jam kerjanya, R memotong dengan “yaudah Minggu aja” sebelum D selesai. Saya mengembalikan giliran: “R, bentar, D belum selesai.” D lalu menambahkan bahwa ia juga tidak bisa ikut sesi gabung hari kerja, dan informasi itu mengubah rencana penggabungan.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#options-dan-trade-off",
+    "href": "portfolio/week-11.html#options-dan-trade-off",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Options dan Trade-off",
+    "text": "Options dan Trade-off\n\n\n\n\n\n\n\n\n\nOpsi\nIsi\nUntuk siapa\nTrade-off\n\n\n\n\n1\nSemua bagian bab 5 selesai Senin, 9 November, 21.00 (usul awal N)\nN\nBentrok dengan jam kerja D\n\n\n2\nTenggat bertahap: D Minggu, 8 November, 21.00; N dan saya Senin, 9 November, 21.00\nD, N\nBagian D dikerjakan lebih awal dengan informasi bab 4 yang sudah final\n\n\n3\nR mengerjakan slide di file terpisah, di luar tabel; tautan dikirim Selasa, 10 November\nR\nSlide bisa tidak sinkron dengan bab 5\n\n\n4a\nAturan status sama untuk semua: paling lambat pukul 10.00\nN\nTidak cocok dengan jam R\n\n\n4b\nStatus diisi paling lambat pukul 23.00 pada malam bagian dikerjakan, atau pukul 10.00 pagi berikutnya, pilih salah satu\nR, D\nAturan tidak seragam, yang N keberatan\n\n\n5\nSesi gabung bersama Selasa, 10 November, 20.00 (N, saya, R); D tidak wajib hadir dan meninjau hasil gabung pada Jumat, 13 November, pagi sebelum dikumpulkan\nN, D\nD tidak ikut sesi gabung, tetapi tetap meninjau",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#agreement-dan-dissent",
+    "href": "portfolio/week-11.html#agreement-dan-dissent",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Agreement dan Dissent",
+    "text": "Agreement dan Dissent\nKesepakatan: opsi 2, 3, dan 5, ditambah opsi 4b untuk dua minggu sampai tenggat.\n\n\n\n\n\n\n\nHal\nIsi\n\n\n\n\nOwner N\nBab 5.1 selesai Senin, 9 November, 21.00; memimpin sesi gabung Selasa, 10 November, 20.00\n\n\nOwner D\nBab 5.2 selesai Minggu, 8 November, 21.00; meninjau dokumen gabungan Jumat, 13 November, sebelum pukul 10.00\n\n\nOwner saya\nBab 5.3 selesai Senin, 9 November, 21.00; menyesuaikan baris tabel untuk bab 5 Senin, 2 November, sebelum pukul 12.00\n\n\nOwner R\nSlide di file terpisah, tautan masuk grup Selasa, 10 November, sebelum sesi gabung; menyesuaikan slide setelah gabung\n\n\nAturan status\nPaling lambat 23.00 pada malam bagian dikerjakan atau 10.00 pagi berikutnya; tautan dokumen induk disematkan di grup\n\n\nReview\nSelasa, 10 November, di awal sesi gabung, 10 menit: apakah aturan status yang berbeda menimbulkan masalah\n\n\nBatas\nPengumpulan tetap dilakukan N, sesuai peran koordinator\n\n\n\nDissent dicatat, bukan dihapus. N tidak setuju dengan aturan status yang berbeda antarorang. Kalimat N yang saya tulis di catatan bersama: “Gua ikut dua minggu ini, tapi gua tetep nggak setuju aturan beda-beda. Kalau di review Selasa ada yang bingung, balik ke satu jam.” N menerima karena tenggatnya tinggal dua minggu dan karena ada titik review, bukan karena keberatannya hilang.\nRangkuman akhir saya kirim ke grup pukul 20.15, dan masing-masing membalas. N dan R dengan “oke”, D dengan “oke, Minggu jam 9 ya”. Untuk menguji apakah “oke” itu persetujuan sungguhan, saya meminta tiap orang menyebut tenggat bagiannya sendiri. Ketiganya menyebut tanggal yang benar.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#relationship-review",
+    "href": "portfolio/week-11.html#relationship-review",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Relationship Review",
+    "text": "Relationship Review\n\nD: setelah panggilan, D mengirim pesan pribadi: “Makasih tadi ditanya lagi. Gua nggak enak kalau minta beda sendiri.” Itu menunjukkan bahwa persetujuan “oke, Senin” di awal adalah false consensus.\nR: saya sendiri memotong R satu kali ketika ia menjelaskan alasan slide, lalu meminta maaf di panggilan. R membalas “santai”. Saya belum tahu apakah teguran soal memotong D membuat R tidak nyaman, jadi saya mencatatnya untuk diperhatikan saat sesi gabung.\nN: N mendapat jadwal gabung yang jelas, tetapi tidak mendapat aturan seragam yang ia minta. Hubungan tetap baik, dengan satu keberatan yang terbuka.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6416,8 +6603,8 @@
     "objectID": "portfolio/week-11.html#analisis-komunikasi",
     "href": "portfolio/week-11.html#analisis-komunikasi",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nEmpat orang dipetakan dengan character, objective, constraint, authority, dan state TAIDA masing-masing. Ketimpangan power (N memegang jadwal, R paling dominan, D paling pendiam) dibaca dan dikelola, termasuk posisi saya yang tidak netral.\n\n\nObjective & state\nObjective kesepakatan bersaing dengan keadilan beban dan dengan peran N. State berbeda tiap orang (Action, Desire, Interest). Uncertainty soal false consensus diuji langsung, bukan diasumsikan.\n\n\nRepertoire & language\nMemisahkan position dari interest dengan pertanyaan (“yang lu butuhin sebenernya statusnya pagi, atau kebaca sebelum checkpoint?”). Rangkuman tertulis, ditambah permintaan agar tiap orang menyebut tenggatnya sendiri.\n\n\nResponse & adaptation\nJeda dan jawaban pendek D mengubah tenggat dan rencana gabung. Interupsi R dikembalikan ke D. Informasi D tentang hari kerja mengubah opsi 5.\n\n\nAgreement, action & relationship\nOwner, tenggat, review, dan batas peran jelas. Dissent N tercatat dengan kondisi kembalinya. Relationship review mencatat dampak pada D, R, dan N, termasuk kesalahan saya memotong R.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6428,7 +6615,7 @@
     "href": "portfolio/week-11.html#penggunaan-ai",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan sebelum panggilan untuk menyusun kerangka tabel position dan interest dari catatan minggu uji, lalu sesudahnya untuk merapikan rangkuman agar sesuai urutan. Saya menolak usulan AI untuk “menetapkan satu aturan status agar adil” karena keputusan itu milik tim, dan dua orang punya constraint jam yang nyata. Saya juga menolak rangkuman AI yang menulis “semua pihak sepakat”, karena itu menghapus keberatan N. Keputusan, pembagian tugas, dan pencatatan dissent tetap saya cocokkan dengan catatan panggilan.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6438,8 +6625,8 @@
     "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback terpenting datang dari D lewat pesan pribadinya. Persetujuan yang paling cepat justru yang paling perlu diuji. Next practice saya: dalam diskusi kelompok, setelah satu usulan diterima, saya meminta orang yang paling sedikit bicara menyebut satu hal yang membuat usul itu sulit baginya. Indikatornya, tidak ada tenggat yang diubah diam-diam setelah rapat.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6450,7 +6637,7 @@
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nEmpat person dipetakan lengkap; ketimpangan power dan posisi saya yang tidak netral dibaca dan dikelola.\n\n\nObjective & State\n4\nMulti-state TAIDA per orang; objective bersaing dan uncertainty false consensus diuji secara eksplisit.\n\n\nRepertoire, Language & AI\n4\nPosition dibedakan dari interest lewat pertanyaan; output AI yang menghapus dissent dan mengambil keputusan tim ditolak.\n\n\nResponse & Adaptation\n4\nRespons D dan interupsi R mengubah tenggat, rencana gabung, dan cara memimpin giliran bicara.\n\n\nAgreement, Action & Relationship\n4\nAgreement dengan owner, tenggat, review, dan batas peran; dissent N dipertahankan; relationship review jujur.\n\n\n\nTotal: 20 / 20 - Lanjut\n\nAssessment Dosen\nSkor: - / 20\nEvidence yang mendukung: -\nPrioritas perbaikan: -\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6483,7 +6670,7 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6493,19 +6680,74 @@
     "objectID": "portfolio/week-13.html#konteks-performance",
     "href": "portfolio/week-13.html#konteks-performance",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nNama diganti inisial. Tugas besar 2 tim saya (N, D, R, dan saya) dikumpulkan N pada Jumat, 13 November 2026, sebelum tenggat. Pada sesi gabung Selasa, 10 November, review singkat aturan status tidak menemukan kebingungan, jadi aturan dari Minggu 11 dipakai sampai selesai. Sampai pengumpulan, riwayat revisi tidak mencatat bagian tertimpa.\nBeberapa adik tingkat dan teman dari kelas lain bertanya cara kami membagi tugas. Saya memutuskan membagikan pelajarannya sebagai unggahan carousel lima slide di akun Instagram pribadi saya pada Sabtu, 14 November 2026, pukul 10.00. Sebelum mengunggah, saya meminta izin N, D, dan R lewat grup pada Jumat malam.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#public-character-target-dan-objective",
+    "href": "portfolio/week-13.html#public-character-target-dan-objective",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Public Character, Target, dan Objective",
+    "text": "Public Character, Target, dan Objective\nPublic character: mahasiswa yang berbagi pengalaman satu tim, bukan ahli manajemen proyek dan bukan perwakilan mata kuliah atau kampus.\nTarget: mahasiswa yang sedang atau akan mengerjakan tugas kelompok. Mereka bukan satu massa. Saya membayangkan tiga orang berbeda:\n\n\n\n\n\n\n\n\nPerson di publik\nContext\nYang ia butuhkan dari unggahan\n\n\n\n\nKoordinator yang kewalahan\nMemegang dokumen, merasa jadi pusat pertanyaan\nCara mengurangi pertanyaan tanpa jadi penagih\n\n\nAnggota yang jam kerjanya berbeda\nKerja paruh waktu atau kuliah pagi\nAturan yang tidak menghukum jamnya\n\n\nAnggota yang sering disalahkan\nBagiannya sering “menimpa” bagian lain\nBukti bahwa masalahnya bisa di cara kerja, bukan di orang\n\n\n\nObjective: pembaca memahami satu core meaning (“tandai siapa memegang bagian mana sebelum mengedit”) dan mau mencobanya satu minggu, tanpa mengira ini jaminan.\nTAIDA map:\n\n\n\n\n\n\n\nTahap\nIsi\n\n\n\n\nTarget\nMahasiswa dengan tugas kelompok yang berjalan\n\n\nAttention\n“Pernah malam terakhir sibuk nyari file yang terbaru?”\n\n\nInterest\nSatu tabel empat kolom di atas dokumen bersama\n\n\nDesire\nMalam penggabungan tanpa bagian tertimpa\n\n\nAction\nCoba satu minggu, lalu cerita kalau gagal",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#izin-dan-batas-dari-tim",
+    "href": "portfolio/week-13.html#izin-dan-batas-dari-tim",
+    "title": "Public Contribution Challenge",
+    "section": "Izin dan Batas dari Tim",
+    "text": "Izin dan Batas dari Tim\n\n\n\n\n\n\n\n\nAnggota\nIzin\nSyarat\n\n\n\n\nN\nBoleh\nAngka catatannya boleh dipakai, asal tanpa nama\n\n\nD\nBoleh\nJam kerjanya jangan disebut\n\n\nR\nBoleh\nJangan ada tangkapan layar yang memperlihatkan nama atau riwayat revisi\n\n\n\nKarena syarat R, gambar tabel di unggahan adalah templat kosong yang saya buat ulang, bukan tangkapan layar dokumen tim.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#public-artifact",
+    "href": "portfolio/week-13.html#public-artifact",
+    "title": "Public Contribution Challenge",
+    "section": "Public Artifact",
+    "text": "Public Artifact\nVersi yang terbit:\n\nSlide 1: “Pernah malam terakhir tugas kelompok sibuk nyari ‘file yang terbaru yang mana’?”\nSlide 2: “Di tugas besar sebelumnya, tim kami (empat orang) mencatat empat kali bagian tertimpa dalam dua minggu, dan lima pertanyaan ‘file mana’ dalam dua malam terakhir.”\nSlide 3: “Yang kami ubah cuma satu: tabel di paling atas dokumen. Kolomnya bagian, pemilik, status, tenggat. Sebelum mengedit, tulis nama dulu. Jam kerja tiap anggota beda-beda, jadi kami sepakati sendiri kapan status paling lambat diisi.”\nSlide 4: “Hasil di tim kami: dua minggu uji tanpa bagian tertimpa, dan sampai tugas dikumpulkan riwayat revisi juga tidak mencatatnya. Ini pengalaman satu tim, bukan penelitian.”\nSlide 5: “Mau coba? Templat kosong ada di highlight ‘template’. Coba satu minggu. Kalau nggak jalan di tim kalian, ceritain di komentar. Itu sama berharganya.”\n\nCaption: “Catatan dari satu tugas kelompok. Angka berasal dari catatan tim kami sendiri (riwayat revisi dokumen dan chat grup), dipakai dengan izin anggota tim. Tidak mewakili mata kuliah atau kampus mana pun.”",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#sumber-evidence-dan-kualitasnya",
+    "href": "portfolio/week-13.html#sumber-evidence-dan-kualitasnya",
+    "title": "Public Contribution Challenge",
+    "section": "Sumber Evidence dan Kualitasnya",
+    "text": "Sumber Evidence dan Kualitasnya\n\n\n\n\n\n\n\n\nKlaim\nSumber\nBatas\n\n\n\n\nEmpat kali tertimpa, lima pertanyaan “file mana”\nCatatan saya dari riwayat revisi dan chat grup tugas besar 1\nDihitung satu orang, satu tim\n\n\nDua minggu uji tanpa tertimpa\nCatatan N pada 19-23 Oktober dan 26 Oktober-1 November\nData N, dipakai dengan izin\n\n\nSampai pengumpulan tidak tertimpa\nRiwayat revisi dokumen tugas besar 2\nTidak ada pembanding; tim yang sama sudah lebih berhati-hati",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "href": "portfolio/week-13.html#context-collapse-dan-reputation-check",
+    "title": "Public Contribution Challenge",
+    "section": "Context-Collapse dan Reputation Check",
+    "text": "Context-Collapse dan Reputation Check\nUnggahan publik bisa dibaca orang yang tidak saya bayangkan: anggota tim sendiri, dosen mata kuliah itu, adik tingkat, atau calon tempat magang. Sebelum terbit, saya membaca draf dari posisi masing-masing dan mengubah empat hal.\n\n\n\n\n\n\n\n\nDraf awal\nMasalah\nVersi terbit\n\n\n\n\n“Dulu tim gua kacau karena ada yang suka nimpa bagian orang”\nMenunjuk satu anggota; R bisa dikenali teman satu angkatan\nAngka kejadian, tanpa pelaku\n\n\n“Ada anggota yang baru bisa ngerjain tengah malem karena kerja”\nMelanggar syarat D\n“Jam kerja tiap anggota beda-beda”\n\n\nMenyebut nama mata kuliah\nBisa terbaca sebagai pernyataan tentang mata kuliah atau dosen\nDihapus\n\n\n“Dijamin nggak ada lagi file ketimpa”\nKlaim tidak didukung\n“Pengalaman satu tim, bukan penelitian”",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#response-dan-correction",
+    "href": "portfolio/week-13.html#response-dan-correction",
+    "title": "Public Contribution Challenge",
+    "section": "Response dan Correction",
+    "text": "Response dan Correction\nDalam dua hari ada tiga respons yang mengubah unggahan:\n\nKomentar adik tingkat: “Jadi ini buat ngawasin anggota yang males ya kak?” Pembacaan ini bertentangan dengan core meaning. Saya membalas, lalu menambah kalimat di caption: “Tabel ini bukan alat mengawasi. Di tim kami, gunanya supaya tidak ada yang perlu bertanya ‘lu ngedit bagian mana’.”\nKomentar teman kelas lain: “Nol tertimpa berarti pasti berhasil dong?” Slide 4 ternyata masih bisa dibaca terlalu kuat. Slide carousel tidak bisa diubah setelah terbit, jadi koreksinya saya tulis di caption dan di komentar yang disematkan: “Koreksi (Minggu, 15 November): nol tertimpa terjadi di satu tim yang sudah sadar masalahnya. Bisa jadi kami lebih hati-hati, bukan cuma karena tabelnya.”\nPesan langsung: “Kalau anggotanya nggak mau ngisi gimana?” Saya menjawab jujur bahwa tabel tidak memaksa siapa pun. Di tim kami tabel jalan karena koordinator dan anggota menyepakatinya dulu, dan aturannya menyesuaikan jam tiap orang. Jawaban ini saya jadikan slide baru di highlight, bukan klaim di unggahan utama.\n\nSaya juga mengirim tautan unggahan dan kedua koreksi ke grup tim. N membalas, “Bagus koreksinya, slide 4 tadi emang agak pede.” Itu menjadi pemeriksaan terakhir bahwa versi publik tidak melampaui apa yang tim alami.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6515,8 +6757,8 @@
     "objectID": "portfolio/week-13.html#analisis-komunikasi",
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nPublik dibaca sebagai tiga orang dengan context berbeda. Character saya dibatasi sebagai mahasiswa yang berbagi pengalaman, bukan ahli atau perwakilan kampus. Anggota tim diperlakukan sebagai pemilik izin atas data mereka.\n\n\nObjective & state\nSatu core meaning dan satu primary action (coba satu minggu). Klaim dibatasi pada evidence satu tim; uncertainty dinyatakan di slide dan caption.\n\n\nRepertoire & language\nBahasa santai sesuai platform dan pembaca, angka konkret tanpa nama, templat kosong sebagai pengganti tangkapan layar. Ajakan bersifat undangan, termasuk mengundang cerita gagal.\n\n\nResponse & adaptation\nDua komentar dan satu pesan langsung menghasilkan dua koreksi tertulis dan satu tambahan di highlight. Koreksi ditandai dengan tanggal karena slide tidak bisa diubah.\n\n\nAgreement, action & relationship\nIzin tim dengan syarat masing-masing dipenuhi. Reputasi anggota dijaga lewat empat perubahan sebelum terbit. Koreksi dikonfirmasi ke tim.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6527,7 +6769,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan sebelum terbit untuk mencari klaim yang terlalu mutlak di draf lima slide. AI menandai “dijamin” di slide 4 dan menyarankan versi yang lebih hati-hati, yang saya pakai dengan perubahan. Saya menolak usulan AI untuk membuka slide 1 dengan statistik “kebanyakan tugas kelompok gagal karena komunikasi”, karena saya tidak punya sumbernya. Saya juga menolak saran memakai tangkapan layar dokumen asli “agar lebih meyakinkan”, karena itu melanggar syarat R. Data tim tidak saya masukkan ke AI selain angka yang memang terbit.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6537,8 +6779,8 @@
     "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback terpenting datang dari komentar “nol tertimpa berarti pasti berhasil”. Saya mengira caption sudah cukup memberi batas, tetapi pembaca memotong ke angka. Next practice saya: batas evidence ditulis di slide yang sama dengan angkanya, bukan di caption. Indikatornya, tidak ada komentar yang membaca angka sebagai jaminan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6549,7 +6791,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPublik dibaca sebagai beberapa orang dengan context berbeda; character publik dibatasi dengan jelas; izin tiap anggota tim dihormati.\n\n\nObjective & State\n4\nCore meaning dan primary action jelas; TAIDA map lengkap; uncertainty dan batas evidence dinyatakan.\n\n\nRepertoire, Language & AI\n4\nArtefak sederhana tanpa membesar-besarkan; sumber dan batasnya dicatat; saran AI tanpa sumber dan yang melanggar izin ditolak.\n\n\nResponse & Adaptation\n4\nTiga respons publik menghasilkan dua koreksi bertanggal dan satu tambahan materi.\n\n\nAgreement, Action & Relationship\n4\nSyarat izin dipenuhi, reputasi anggota dijaga, dan koreksi dikonfirmasi kembali ke tim.\n\n\n\nTotal: 20 / 20 - Lanjut\n\nAssessment Dosen\nSkor: - / 20\nEvidence yang mendukung: -\nPrioritas perbaikan: -\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6582,7 +6824,7 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6592,19 +6834,118 @@
     "objectID": "portfolio/week-15.html#konteks-performance",
     "href": "portfolio/week-15.html#konteks-performance",
     "title": "Capstone Performance Portfolio",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks Performance",
+    "text": "Konteks Performance\nNama diganti inisial. Ini lanjutan Minggu 12 dan 14. Grup badminton teman kami menjalankan uji coba bayar per datang sejak 15 November, dengan cek tengah yang sudah dijadwalkan pada Minggu, 29 November 2026, setelah main. Cek tengah berlangsung pukul 18.05 di warung dekat lapangan, selama sekitar 25 menit, dengan delapan anggota yang hadir hari itu.\nSaya menjadi fasilitator, karena saya yang mengusulkan diskusi Minggu 12 dan memegang pengingat bulan November. Di awal, saya meminta izin agar T menjadi observer dan mencatat tiga hal: kapan saya memotong orang, siapa yang belum bicara, dan apakah saya mendorong pilihan saya sendiri. T juga boleh menyela satu kali bila saya memotong orang berulang. Semua yang hadir setuju. Pertemuan tidak direkam. Transcript di bawah disusun dari catatan T dan catatan saya yang ditulis segera setelah pertemuan, lalu dicocokkan berdua.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence",
-    "href": "portfolio/week-15.html#evidence",
+    "objectID": "portfolio/week-15.html#data-tiga-minggu-uji-coba",
+    "href": "portfolio/week-15.html#data-tiga-minggu-uji-coba",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Data Tiga Minggu Uji Coba",
+    "text": "Data Tiga Minggu Uji Coba\n\n\n\n\n\n\n\n\n\n\n\nMinggu\nKonfirmasi\nDatang\nBiaya per orang\nTalangan F\nBatal setelah batas\n\n\n\n\n15 November\n10\n10\nRp 32.000\nRp 0\n1, dioper\n\n\n22 November\n9\n8\nRp 36.000 (Rp 4.000 sisa pembulatan masuk kas)\nRp 0\n2: 1 dioper, 1 tanpa pengganti dan tetap membayar\n\n\n29 November\n8\n8\nRp 40.000\nRp 0\n0\n\n\n\nKas cadangan per 29 November: Rp 244.000, belum pernah dipakai.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#person-character-dan-state-map",
+    "href": "portfolio/week-15.html#person-character-dan-state-map",
+    "title": "Capstone Performance Portfolio",
+    "section": "Person, Character, dan State Map",
+    "text": "Person, Character, dan State Map\n\n\n\n\n\n\n\n\n\n\nPerson\nCharacter hari itu\nObjective\nAuthority\nState sebelum cek tengah\n\n\n\n\nF\nPemesan lapangan, tidak lagi menalangi\nTalangan tetap nol, grup tetap jalan\nPemesanan dan perubahan lapangan\nLega; belum bicara soal biaya\n\n\nS\nAnggota paling rutin; menolak uji coba di Minggu 12\nIuran bulanan yang pasti\nAtas suaranya sendiri\nMenunggu bukti bahwa usulnya lebih baik\n\n\nH\nJarang datang, bayar per datang\nBiaya tidak naik terus\nAtas suaranya sendiri\nMulai keberatan dengan biaya\n\n\nK\nKerja shift; memakai oper slot\nTetap bisa ikut walau jadwal berubah\nAtas suaranya sendiri\nPuas dengan oper slot\n\n\nT\nAnggota baru; observer hari itu\nMencatat dengan jujur\nAtas catatan observasinya\nNetral, tidak ikut memutuskan\n\n\nSaya\nFasilitator sekaligus anggota yang mengusulkan uji coba\nKeputusan berbasis data untuk lanjut, ubah, atau berhenti\nTidak ada atas lapangan atau uang F\nYakin uji coba berjalan baik\n\n\n\nSatu anggota yang baru kembali setelah absen sebulan juga hadir. Penyelesaian tunggakannya urusan pribadinya dengan F, dan sengaja tidak dibahas.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#performance-plan",
+    "href": "portfolio/week-15.html#performance-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Performance Plan",
+    "text": "Performance Plan\n\nMenyampaikan data tiga minggu dalam dua menit.\nMemeriksa interpretasi data bersama, sebelum memberi rekomendasi.\nMembuka giliran bicara, dimulai dari yang belum bicara.\nMembahas opsi, termasuk usul bulanan S yang dijanjikan sebagai pembanding.\nMenutup dengan owner, batas waktu, review 6 Desember, dan disagreement yang tercatat.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#transcript-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#transcript-dan-decisive-adaptation",
+    "title": "Capstone Performance Portfolio",
+    "section": "Transcript dan Decisive Adaptation",
+    "text": "Transcript dan Decisive Adaptation\n\nSaya: “Tiga minggu, F nalangin nol rupiah. Batal tanpa pengganti cuma sekali, dan orangnya tetep bayar. Jadi menurut gua cara bayar baru ini jalan, gua usul lanjut tanpa perubahan sampai review 6 Desember.”\nH: “Jalan buat F iya. Tapi tiap minggu makin mahal. Tiga puluh dua, tiga puluh enam, sekarang empat puluh. Buat gua empat puluh ribu udah berat.”\nSaya: “Itu karena akhir November banyak yang ujian, jadi yang dateng lebih…”\nH: “Bisa jadi. Tapi gua juga mikir-mikir mau dateng kalau segitu.”\nK: “Itu dia. Makin mahal, makin dikit yang dateng, makin mahal lagi.”\nS: “Makanya bulanan. Bayarnya pasti, nggak tergantung siapa yang dateng.”\nSaya: “Bulanan tetep bisa…”\n\nDi titik ini saya menyimpang dari rencana. Langkah 2 seharusnya memeriksa interpretasi data bersama, tetapi saya langsung membuka dengan rekomendasi. T lalu memakai satu kesempatan menyelanya dan berkata, “Lu udah dua kali jawab H pakai data sebelum H selesai.”\n\nSaya: “Bener. Gua terlalu cepet bilang cara bayar baru ini jalan. Ukuran yang kita pasang cuma talangan F, dan itu tercapai. Tapi ada ukuran yang nggak kita pasang: biaya per orang. H, K, kalian berdua lagi ngomong soal itu. Gua salah tadi nyebutnya ‘karena ujian’ tanpa nanya.”\nSaya: “F, lapangan kedua itu bisa dibatalin nggak kalau yang konfirmasi sedikit?”\nF: “Bisa, paling telat Sabtu jam enam sore. Lewat dari itu bayar penuh.”\nH: “Kalau cuma satu lapangan, delapan orang jadi dua puluh ribu. Nunggu giliran lebih lama, tapi gua mending gitu.”\nS: “Delapan orang satu lapangan itu nunggunya lama banget.”\nSaya: “Itu gua catat sebagai pertanyaan terbuka buat 6 Desember. Minggu depan kita coba dulu.”\nK: “Tapi kalau batas konfirmasi jadi jam enam sore, gua susah. Tuker shift biasanya baru ketahuan Sabtu malem.”\nSaya: “Gimana kalau batas konfirmasi jam enam sore buat nentuin jumlah lapangan, tapi oper slot tetep boleh sampai Minggu jam dua belas siang?”\nK: “Itu masih bisa. Gua lebih suka jam sembilan, tapi oke.”\n\nAdaptasi yang menentukan: saya membatalkan rekomendasi “lanjut tanpa perubahan” yang saya bawa. Respons H dan K menunjukkan ukuran yang tidak kami pasang. Informasi dari F tentang batas pembatalan lapangan menghasilkan aturan baru. Batas konfirmasi berubah dari Sabtu 21.00 menjadi 18.00. Perubahan itu merugikan K, jadi kami menyeimbangkannya dengan batas oper slot yang lebih panjang.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#agreement",
+    "href": "portfolio/week-15.html#agreement",
+    "title": "Capstone Performance Portfolio",
+    "section": "Agreement",
+    "text": "Agreement\n\n\n\n\n\n\n\nHal\nIsi\n\n\n\n\nAturan baru\nBatas konfirmasi Sabtu 18.00. Bila konfirmasi 8 orang atau kurang, F membatalkan lapangan kedua dan bermain satu lapangan. Oper slot boleh sampai Minggu 12.00\n\n\nUkuran baru\nSelain talangan F, biaya per orang dicatat tiap minggu\n\n\nOwner F\nMengecek konfirmasi Sabtu 18.00, memutuskan satu atau dua lapangan, dan mengumumkannya paling lambat 18.15\n\n\nOwner saya\nMemperbarui deskripsi grup dan mengirim ringkasan pertemuan pada Senin, 30 November\n\n\nOwner S\nMenyiapkan hitungan iuran bulanan untuk anggota yang mau ikut, sebagai pembanding di review\n\n\nReview\nMinggu, 6 Desember 2026, setelah main (rencana); pertanyaan terbuka: apakah 8 orang di satu lapangan terlalu lama menunggu",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#specific-disagreement",
+    "href": "portfolio/week-15.html#specific-disagreement",
+    "title": "Capstone Performance Portfolio",
+    "section": "Specific Disagreement",
+    "text": "Specific Disagreement\n\nS tetap tidak setuju dengan bayar per datang. Ia menganggap aturan satu-atau-dua lapangan “nambal masalah yang harusnya beres pakai bulanan”. Keberatannya dicatat dengan kalimatnya sendiri. Usul bulanan menjadi tugas S untuk review, bukan ditutup.\nK menerima batas 18.00 dengan keberatan, karena lebih memilih 21.00. Bila batas baru membuat K batal lebih dari satu kali sampai review, batas waktu dibahas ulang.\n\nRingkasan yang saya bacakan di akhir pertemuan menyebut kedua disagreement ini. Di versi pertama ringkasan, saya mengucapkan “kita semua sepakat”. S langsung menyela, “Gua belum sepakat, ya,” dan saya mengulang ringkasan dengan menyebut keberatan S.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#relationship-outcome",
+    "href": "portfolio/week-15.html#relationship-outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "Relationship Outcome",
+    "text": "Relationship Outcome\n\nH mengatakan ia akan datang minggu depan “kalau satu lapangan”. H merasa keberatannya didengar, bukan dijelaskan.\nK tetap ikut dengan aturan yang sedikit merugikannya, karena oper slot dipertahankan.\nS tidak mendapat keputusan yang ia mau, tetapi mendapat peran resmi untuk membandingkan. Setelah pertemuan S berkata, “Oke, gua bikin hitungannya, biar kelihatan.”\nF tidak lagi menalangi dan tidak lagi menagih. Keputusan lapangan yang memang wewenangnya kini menjadi bagian aturan.\nAnggota yang baru kembali ikut membayar sesuai aturan, dan tidak ada yang menyinggung absennya.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer Feedback dan Replay",
+    "text": "Observer Feedback dan Replay\nCatatan T setelah pertemuan:\n\n“Lu dua kali jawab H sebelum H selesai, dan dua-duanya pakai data.”\n“Lu baru nanya F soal lapangan setelah K ngomong. Padahal F yang paling tahu pilihannya, dan dari awal F belum ngomong.”\n“Pas ngerangkum pertama kali, lu bilang ‘kita semua sepakat’, padahal S belum, sampai S sendiri yang harus nyela.”\n\nReplay pembukaan yang akan saya pakai pada review 6 Desember:\n\n“Ini data tiga minggu. Talangan F nol. Biaya per orang naik dari 32 ke 40 ribu, dan itu yang belum kita ukur dari awal. Sebelum gua ngasih pendapat, gua mau denger dulu dari yang paling ngerasain biayanya.”",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique",
+    "href": "portfolio/week-15.html#ai-critique",
+    "title": "Capstone Performance Portfolio",
+    "section": "AI Critique",
+    "text": "AI Critique\nAI saya gunakan sebelum pertemuan untuk merangkum data tiga minggu dalam tabel dan mencari caveat yang terlewat. AI menyimpulkan “uji coba berhasil karena talangan nol”. Kesimpulan itu saya pakai sebagai pembuka, dan justru itu yang dibantah H dan K. Kesalahannya bukan hanya pada AI: saya dan AI sama-sama hanya melihat ukuran yang kami pasang. AI tidak menyebut tren biaya per orang, walau angkanya ada di tabel. Setelah pertemuan, AI tidak dipakai lagi untuk ringkasan grup, dan catatan observasi T tidak dimasukkan ke AI.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#reflection",
+    "href": "portfolio/week-15.html#reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "Reflection",
+    "text": "Reflection\nSemester ini saya belajar bahwa data yang saya kumpulkan sendiri paling mudah membuat saya yakin terlalu cepat. Di Minggu 6 saya salah memilih target pertama, di Minggu 11 saya hampir menerima persetujuan D yang palsu, dan di cek tengah ini saya membela data sebelum mendengar. Yang berubah adalah reaksi saya setelah dikoreksi: berhenti, mengakui di depan orang yang mengoreksi, lalu bertanya kepada orang yang punya authority atas pilihannya. Tindakan konkret saya berikutnya ada di replay di atas: membuka review 6 Desember dengan mendengar sebelum merekomendasikan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6614,8 +6955,8 @@
     "objectID": "portfolio/week-15.html#analisis-komunikasi",
     "href": "portfolio/week-15.html#analisis-komunikasi",
     "title": "Capstone Performance Portfolio",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Analisis Komunikasi",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nEnam person dipetakan dengan objective, authority, dan state. Saya menyadari posisi ganda sebagai fasilitator dan pengusul uji coba, dan memakai observer untuk mengimbanginya.\n\n\nObjective & state\nObjective keputusan berbasis data bersaing dengan keyakinan saya sendiri. State berubah: dari rekomendasi “lanjut” ke aturan baru. Disagreement S dan K dikelola, bukan dihapus.\n\n\nRepertoire & language\nRencana lima langkah; data dalam tabel; pengakuan terbuka (“gua salah tadi”); pertanyaan kepada pemilik authority (F). Ringkasan diulang ketika ternyata tidak akurat.\n\n\nResponse & adaptation\nRespons H dan K serta sela T mengubah rekomendasi, ukuran, dan aturan. Informasi F menentukan batas waktu baru. Kerugian bagi K diimbangi oper slot.\n\n\nAgreement, action & relationship\nOwner, batas waktu, ukuran baru, dan review 6 Desember jelas. Disagreement S dan K spesifik dan tercatat. Relationship outcome dicatat per orang.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6626,7 +6967,7 @@
     "href": "portfolio/week-15.html#penggunaan-ai",
     "title": "Capstone Performance Portfolio",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI digunakan sebelum pertemuan untuk merangkum data tiga minggu dan mencari caveat. Seperti tercatat di AI critique, kesimpulan AI “uji coba berhasil karena talangan nol” ternyata keliru dan saya tolak setelah respons H dan K. Pembuka berbasis kesimpulan AI itu menyimpang dari rencana saya sendiri. Untuk review 6 Desember, saya menolak usulan AI yang kembali menyarankan membuka dengan rekomendasi, dan memakai pembuka replay di atas. Keputusan dan catatan observer tidak diserahkan ke AI.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6636,8 +6977,8 @@
     "objectID": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
     "title": "Capstone Performance Portfolio",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback terpenting datang dari observer T: saya menjawab data dengan data sebelum orang selesai bicara. Next practice saya: dalam pertemuan yang membahas usul saya sendiri, saya bicara paling akhir pada putaran pertama, dan menunjuk observer setiap kali saya menjadi pengusul. Indikatornya, observer tidak mencatat saya memotong orang dengan data.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -6648,7 +6989,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPerson, character, authority, dan state dipetakan; posisi ganda saya diimbangi observer.\n\n\nObjective & State\n4\nObjective, state, dan rencana jelas; keyakinan awal saya direvisi oleh evidence yang diamati.\n\n\nRepertoire, Language & AI\n4\nData disajikan berlapis, pengakuan terbuka, ringkasan dikoreksi; kesimpulan AI dikritik secara spesifik, termasuk bagian kesalahan saya sendiri.\n\n\nResponse & Adaptation\n4\nDecisive adaptation ditopang respons H dan K, sela observer, dan informasi F, lalu mengubah aturan dan ukuran.\n\n\nAgreement, Action & Relationship\n4\nAgreement dengan owner dan review; disagreement S dan K spesifik; relationship outcome per orang; refleksi ditunjukkan lewat tindakan.\n\n\n\nTotal: 20 / 20 - Lanjut\n\nAssessment Dosen\nSkor: - / 20\nEvidence yang mendukung: -\nPrioritas perbaikan: -\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
