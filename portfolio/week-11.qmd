@@ -1,10 +1,10 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: " - "
+description: "Memfasilitasi review minggu uji dan pembagian sisa tugas besar 2 bersama N, D, dan R yang punya objective, jam, dan authority berbeda."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -18,8 +18,156 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks Performance
 
-{{< include ../includes/evidence-template.md >}}
+Nama diganti inisial. Ini lanjutan Minggu 6-10 dengan tim tugas besar saya: N (koordinator), D (kerja paruh waktu), dan R. Pada Minggu 10 kami sepakat menjalankan minggu uji tabel pemilik bagian pada 26 Oktober sampai 1 November untuk bab 3 dan 4, dengan review pada Minggu, 1 November 2026, pukul 19.30. Review itu berlangsung lewat panggilan video. Rencananya 15 menit, tetapi berjalan 35 menit karena di tengah review muncul masalah yang lebih besar: pembagian sisa pekerjaan sebelum tenggat Jumat, 13 November 2026.
+
+Sisa pekerjaan ada tiga: bab 5 (analisis dan penutup), slide presentasi, dan penggabungan akhir. Kali ini R hadir untuk pertama kalinya dalam pembicaraan tentang cara kerja, jadi ada empat orang dengan jadwal dan kepentingan yang berbeda.
+
+Objective saya: kesepakatan pembagian sisa pekerjaan yang bisa dijalankan keempat orang, tanpa mengulang malam penggabungan seperti tugas besar 1. Objective yang bersaing: saya juga anggota yang punya bagian, jadi saya tidak netral; saya ingin beban adil, tetapi tidak ingin terlihat mengatur karena koordinatornya N. Uncertainty terbesar: apakah persetujuan yang muncul cepat benar-benar persetujuan.
+
+## Hasil Minggu Uji
+
+N membuka dengan catatannya. Ukuran review berasal dari kesepakatan Minggu 10.
+
+| Ukuran | Target | Hasil 26 Oktober - 1 November |
+|---|---|---|
+| Bagian tertimpa | Nol | Nol |
+| Pertanyaan "file mana" di grup | Nol | Satu, dari R pada Kamis malam |
+| Lama mengisi status | Tidak lebih dari semenit | Rata-rata sekitar 45 detik |
+| D terlambat mengisi status | Tidak lebih dari dua kali | Satu kali |
+
+Satu ukuran tidak tercapai. Pertanyaan "file mana" muncul sekali karena R membuka salinan lama yang tersimpan di ponselnya. Kami tidak menganggapnya tercapai. Solusinya kecil: tautan dokumen induk disematkan di grup, dan ukuran ini dicek lagi di review berikutnya.
+
+Satu temuan di luar ukuran: R tidak pernah mengisi status pagi. R mengisi status bagian 4.3 pada malam berikutnya, saat ia mulai bekerja lagi, sehingga statusnya selalu tertinggal satu hari. Akibatnya, saat checkpoint Rabu siang, baris R masih menunjukkan status Senin, dan N tidak tahu apakah bagian 4.3 sudah bergerak.
+
+## Stakeholder Person Map dan Multi-State TAIDA
+
+| Person | Character dan situasi | Objective | Constraint | Authority | State TAIDA |
+|---|---|---|---|---|---|
+| **N** | Koordinator, teliti, tidak mau jadi penagih | Penggabungan tidak menumpuk di malam terakhir | Ikut menulis bab 5; menanggung kesan "yang ngatur" | Dokumen induk, pembagian bagian, jadwal gabung | Action: sudah menjalankan tabel dua minggu |
+| **D** | Paling pendiam di panggilan; kerja di kedai Senin-Kamis pukul 17.00-22.00 | Bagian yang bisa selesai di luar jam kerja | Hanya Jumat sampai Minggu yang longgar | Waktu dan bagiannya sendiri | Desire: mau memakai tabel asal jam cocok |
+| **R** | Paling banyak bicara; kuliah pagi, produktif malam | Bagian yang bisa dikerjakan sendiri tanpa menunggu orang lain | Tidak bisa mengisi status pagi | Bagiannya sendiri dan persetujuannya terhadap aturan | Interest: memakai tabel, ragu dengan aturan jam |
+| **Saya** | Anggota sekaligus pengusul tabel | Beban adil dan kesepakatan yang jelas | Tidak berwenang membagi tugas; bukan pihak netral | Bagian saya sendiri | Action |
+
+Saya mencatat dua ketimpangan power. N memegang dokumen dan jadwal, sehingga usulnya cenderung langsung diikuti. Di panggilan, R paling cepat dan paling sering bicara, sedangkan D paling jarang. Ketimpangan kedua ini yang paling saya waspadai, karena D yang constraint-nya paling keras.
+
+## Position dan Interest
+
+| Person | Position yang diucapkan | Interest di baliknya |
+|---|---|---|
+| **N** | “Semua bagian bab 5 selesai Senin, 9 November, biar gua gabung Selasa.” | Ada jeda sebelum tenggat, dan N tidak menggabung sendirian di malam terakhir |
+| **R** | “Gua ambil slide aja. Status gua isi malem, jangan disuruh pagi.” | Bekerja di jam produktifnya, dan bagian yang tidak bergantung pada orang lain |
+| **D** | “Oke, Senin.” (lalu dikoreksi menjadi “Minggu aja deh, kalau boleh.”) | Tidak menulis di hari kerja, dan tidak dicap paling lambat |
+| **Saya** | “Bab 5 dibagi tiga, slide satu orang.” | Beban kira-kira sama dan tidak ada yang tertinggal |
+
+**Common ground** yang saya rangkum dan dikonfirmasi keempatnya: tidak ada yang mau mengulang malam terakhir tugas besar 1, dan semua setuju bab 5 harus siap sebelum slide difinalkan.
+
+## Negotiation Evidence
+
+> **N:** “Usul gua: bab 5 dibagi tiga, kumpul semua Senin 9 November jam sembilan malem. Selasa gua gabung. Gimana?”
+>
+> **R:** “Oke. Tapi gua slide aja ya, jangan bab 5. Dan status jangan pagi, gua kuliah jam tujuh.”
+>
+> **D:** “Oke, Senin.”
+>
+> **Saya:** “Sebentar, sebelum dianggap sepakat. D, Senin itu lu masuk kerja kan? Realistis nggak buat lu, atau tadi oke karena yang lain udah oke?”
+>
+> **D:** “...Sebenernya nggak. Senin gua pulang jam sepuluh. Kalau boleh, bagian gua gua kelarin Minggu, 8 November. Malah lebih cepet sehari.”
+>
+> **N:** “Lebih cepet malah bagus. Kenapa tadi bilang oke?”
+>
+> **D:** “Ya biar cepet aja.”
+>
+> **R:** “Berarti beres kan? D Minggu, yang lain Senin.”
+>
+> **Saya:** “Hampir. Sisa satu: status R. Kemarin Rabu siang baris R masih status kemarin. N, yang lu butuhin sebenernya statusnya pagi, atau statusnya kebaca sebelum checkpoint?”
+>
+> **N:** “Kebaca sebelum gua ngecek. Gua ngeceknya jam dua belas.”
+>
+> **R:** “Kalau gitu gua isi malem itu juga, abis ngerjain, paling telat jam sebelas. Jangan nunggu besok malemnya lagi. Kan tetep kebaca sebelum jam dua belas.”
+>
+> **N:** “Bisa sih. Tapi gua nggak suka aturannya beda-beda tiap orang. Nanti yang lain ikut minta.”
+>
+> **D:** “Gua tetep pagi aja, nggak apa-apa.”
+>
+> **Saya:** “Jadi ada dua pilihan buat aturan status, dan N belum setuju sama yang kedua. Gua catat dua-duanya dulu.”
+
+Ada satu momen yang saya koreksi sendiri. Saat D menjelaskan jam kerjanya, R memotong dengan "yaudah Minggu aja" sebelum D selesai. Saya mengembalikan giliran: "R, bentar, D belum selesai." D lalu menambahkan bahwa ia juga tidak bisa ikut sesi gabung hari kerja, dan informasi itu mengubah rencana penggabungan.
+
+## Options dan Trade-off
+
+| Opsi | Isi | Untuk siapa | Trade-off |
+|---|---|---|---|
+| **1** | Semua bagian bab 5 selesai Senin, 9 November, 21.00 (usul awal N) | N | Bentrok dengan jam kerja D |
+| **2** | Tenggat bertahap: D Minggu, 8 November, 21.00; N dan saya Senin, 9 November, 21.00 | D, N | Bagian D dikerjakan lebih awal dengan informasi bab 4 yang sudah final |
+| **3** | R mengerjakan slide di file terpisah, di luar tabel; tautan dikirim Selasa, 10 November | R | Slide bisa tidak sinkron dengan bab 5 |
+| **4a** | Aturan status sama untuk semua: paling lambat pukul 10.00 | N | Tidak cocok dengan jam R |
+| **4b** | Status diisi paling lambat pukul 23.00 pada malam bagian dikerjakan, atau pukul 10.00 pagi berikutnya, pilih salah satu | R, D | Aturan tidak seragam, yang N keberatan |
+| **5** | Sesi gabung bersama Selasa, 10 November, 20.00 (N, saya, R); D tidak wajib hadir dan meninjau hasil gabung pada Jumat, 13 November, pagi sebelum dikumpulkan | N, D | D tidak ikut sesi gabung, tetapi tetap meninjau |
+
+## Agreement dan Dissent
+
+Kesepakatan: opsi 2, 3, dan 5, ditambah opsi 4b untuk dua minggu sampai tenggat.
+
+| Hal | Isi |
+|---|---|
+| **Owner N** | Bab 5.1 selesai Senin, 9 November, 21.00; memimpin sesi gabung Selasa, 10 November, 20.00 |
+| **Owner D** | Bab 5.2 selesai Minggu, 8 November, 21.00; meninjau dokumen gabungan Jumat, 13 November, sebelum pukul 10.00 |
+| **Owner saya** | Bab 5.3 selesai Senin, 9 November, 21.00; menyesuaikan baris tabel untuk bab 5 Senin, 2 November, sebelum pukul 12.00 |
+| **Owner R** | Slide di file terpisah, tautan masuk grup Selasa, 10 November, sebelum sesi gabung; menyesuaikan slide setelah gabung |
+| **Aturan status** | Paling lambat 23.00 pada malam bagian dikerjakan atau 10.00 pagi berikutnya; tautan dokumen induk disematkan di grup |
+| **Review** | Selasa, 10 November, di awal sesi gabung, 10 menit: apakah aturan status yang berbeda menimbulkan masalah |
+| **Batas** | Pengumpulan tetap dilakukan N, sesuai peran koordinator |
+
+**Dissent dicatat, bukan dihapus.** N tidak setuju dengan aturan status yang berbeda antarorang. Kalimat N yang saya tulis di catatan bersama: "Gua ikut dua minggu ini, tapi gua tetep nggak setuju aturan beda-beda. Kalau di review Selasa ada yang bingung, balik ke satu jam." N menerima karena tenggatnya tinggal dua minggu dan karena ada titik review, bukan karena keberatannya hilang.
+
+Rangkuman akhir saya kirim ke grup pukul 20.15, dan masing-masing membalas. N dan R dengan "oke", D dengan "oke, Minggu jam 9 ya". Untuk menguji apakah "oke" itu persetujuan sungguhan, saya meminta tiap orang menyebut tenggat bagiannya sendiri. Ketiganya menyebut tanggal yang benar.
+
+## Relationship Review
+
+- **D:** setelah panggilan, D mengirim pesan pribadi: "Makasih tadi ditanya lagi. Gua nggak enak kalau minta beda sendiri." Itu menunjukkan bahwa persetujuan "oke, Senin" di awal adalah false consensus.
+- **R:** saya sendiri memotong R satu kali ketika ia menjelaskan alasan slide, lalu meminta maaf di panggilan. R membalas "santai". Saya belum tahu apakah teguran soal memotong D membuat R tidak nyaman, jadi saya mencatatnya untuk diperhatikan saat sesi gabung.
+- **N:** N mendapat jadwal gabung yang jelas, tetapi tidak mendapat aturan seragam yang ia minta. Hubungan tetap baik, dengan satu keberatan yang terbuka.
+
+## Analisis Komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & character** | Empat orang dipetakan dengan character, objective, constraint, authority, dan state TAIDA masing-masing. Ketimpangan power (N memegang jadwal, R paling dominan, D paling pendiam) dibaca dan dikelola, termasuk posisi saya yang tidak netral. |
+| **Objective & state** | Objective kesepakatan bersaing dengan keadilan beban dan dengan peran N. State berbeda tiap orang (Action, Desire, Interest). Uncertainty soal false consensus diuji langsung, bukan diasumsikan. |
+| **Repertoire & language** | Memisahkan position dari interest dengan pertanyaan ("yang lu butuhin sebenernya statusnya pagi, atau kebaca sebelum checkpoint?"). Rangkuman tertulis, ditambah permintaan agar tiap orang menyebut tenggatnya sendiri. |
+| **Response & adaptation** | Jeda dan jawaban pendek D mengubah tenggat dan rencana gabung. Interupsi R dikembalikan ke D. Informasi D tentang hari kerja mengubah opsi 5. |
+| **Agreement, action & relationship** | Owner, tenggat, review, dan batas peran jelas. Dissent N tercatat dengan kondisi kembalinya. Relationship review mencatat dampak pada D, R, dan N, termasuk kesalahan saya memotong R. |
+
+## Penggunaan AI
+
+AI digunakan sebelum panggilan untuk menyusun kerangka tabel position dan interest dari catatan minggu uji, lalu sesudahnya untuk merapikan rangkuman agar sesuai urutan. Saya menolak usulan AI untuk "menetapkan satu aturan status agar adil" karena keputusan itu milik tim, dan dua orang punya constraint jam yang nyata. Saya juga menolak rangkuman AI yang menulis "semua pihak sepakat", karena itu menghapus keberatan N. Keputusan, pembagian tugas, dan pencatatan dissent tetap saya cocokkan dengan catatan panggilan.
+
+## Feedback dan Tindak Lanjut
+
+Feedback terpenting datang dari D lewat pesan pribadinya. Persetujuan yang paling cepat justru yang paling perlu diuji. Next practice saya: dalam diskusi kelompok, setelah satu usulan diterima, saya meminta orang yang paling sedikit bicara menyebut satu hal yang membuat usul itu sulit baginya. Indikatornya, tidak ada tenggat yang diubah diam-diam setelah rapat.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Empat person dipetakan lengkap; ketimpangan power dan posisi saya yang tidak netral dibaca dan dikelola. |
+| **Objective & State** | 4 | Multi-state TAIDA per orang; objective bersaing dan uncertainty false consensus diuji secara eksplisit. |
+| **Repertoire, Language & AI** | 4 | Position dibedakan dari interest lewat pertanyaan; output AI yang menghapus dissent dan mengambil keputusan tim ditolak. |
+| **Response & Adaptation** | 4 | Respons D dan interupsi R mengubah tenggat, rencana gabung, dan cara memimpin giliran bicara. |
+| **Agreement, Action & Relationship** | 4 | Agreement dengan owner, tenggat, review, dan batas peran; dissent N dipertahankan; relationship review jujur. |
+
+**Total: 20 / 20 - Lanjut**
+
+::: {.assessor-only}
+### Assessment Dosen
+
+**Skor:** - / 20
+
+**Evidence yang mendukung:**  -
+
+**Prioritas perbaikan:**  -
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
