@@ -3,7 +3,7 @@ title: "Indeks Portfolio"
 sidebar: portfolio
 toc: false
 listing:
-  contents: "week-*.qmd"
+  contents: ["week-*.qmd", "UAS/index.qmd"]
   type: table
   sort: "week asc"
   fields: [week, title, status, self_score, assessor_score]

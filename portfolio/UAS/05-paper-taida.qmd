@@ -1,0 +1,149 @@
+---
+title: "Bukan Malas, tetapi Salah Hitung"
+subtitle: "Memecahkan masalah tumpukan tenggat tugas mahasiswa dengan siklus PUDAL dan AI sebagai pengkritik"
+author: "Ihsan Fadhlih Akbar (18225021)"
+lang: id
+---
+
+[Indeks](index.qmd) · [Slide](06-slide-taida.qmd)
+
+**Topik:** Problem akademik · **Konteks:** proyek UAS KIPP Triune Academic Commons, Tema 06 (Tim 11 dan Tim 12)
+
+# Abstrak
+
+Mahasiswa yang tugasnya menumpuk sering dinasihati agar "lebih disiplin" atau "jangan menunda". Paper ini menunjukkan bahwa nasihat itu bisa salah sasaran. Tiga mahasiswa STI tingkat 2 (R01–R03) diwawancarai pada 3 Desember 2026, lalu mencatat kendala harian selama dua minggu. Pada minggu puncak, mereka bekerja rata-rata 38 jam dan tidur kurang dari enam jam selama rata-rata lima malam. Analisis Pareto atas 40 catatan kendala menunjukkan bahwa penyebab terbesarnya adalah perkiraan jam yang terlalu optimis, bukan kemalasan: jam nyata mencapai 1,5–1,8 kali perkiraan mereka sendiri. Dengan siklus PUDAL (*Perceive, Understand, Decide, Act, Learn*), empat alternatif dibandingkan memakai *decision matrix* berbobot. AI dipakai sebagai penanya dan pengkritik, bukan pemilih solusi. Putaran pertama gagal mencapai target karena peta beban kerja masih memakai perkiraan yang bias. Setelah perkiraan dikoreksi dengan data pribadi dan tugas kelompok diberi tenggat internal, jam kerja minggu puncak turun menjadi 24 jam. Temuan ini berasal dari tiga orang dan belum dapat digeneralisasi, tetapi memperlihatkan bahwa masalah akademik yang tampak sebagai soal sikap bisa jadi soal pengukuran.
+
+**Kata kunci:** manajemen tenggat; *planning fallacy*; pemecahan masalah akademik; *decision matrix*; AI dalam pendidikan
+
+# 1. Pendahuluan: satu minggu, empat tenggat {#pendahuluan}
+
+Hampir setiap mahasiswa pernah mengalami minggu ketika beberapa tugas besar jatuh tempo bersamaan. Respons yang umum adalah begadang, mengerjakan seadanya, lalu berjanji "semester depan mulai lebih awal". Janji itu jarang bertahan, dan penjelasan yang paling sering terdengar adalah kurang disiplin.
+
+Penjelasan itu jarang diuji. Pada proyek UAS KIPP Triune Academic Commons, Tema 06 *AI for Academic Problem Solving*, Tim 11 dan Tim 12 memilih masalah ini sebagai kasus utama. Kami tidak berangkat dari dugaan, tetapi dari data tiga mahasiswa. Paper ini merangkum perjalanan kasus itu: dari keluhan, ke akar penyebab, ke keputusan, sampai hasil dua putaran percobaan.
+
+Pertanyaan yang ingin dijawab: **apa sebenarnya penyebab tugas menumpuk pada ketiga mahasiswa ini, dan apakah solusi yang menyasar penyebab itu benar-benar menurunkan beban minggu puncak?**
+
+# 2. Perceive: seberapa berat masalahnya {#perceive}
+
+Tiga mahasiswa STI tingkat 2 diwawancarai lewat chat pada 3 Desember 2026 dan diidentifikasi sebagai R01–R03. Nama mata kuliah disamarkan. R01 menghadapi empat tugas besar, termasuk satu mata kuliah yang materinya belum ia pahami. R02 aktif di kepanitiaan dan pernah melewatkan satu tenggat pada semester sebelumnya. R03 adalah ketua kelompok yang sering menunggu bagian anggotanya.
+
+| Ukuran pada minggu puncak | R01 | R02 | R03 | Rata-rata |
+|---|---:|---:|---:|---:|
+| Tugas besar bertenggat dalam tujuh hari yang sama | 4 | 3 | 4 | 3,7 |
+| Mulai mengerjakan (hari sebelum tenggat) | 5 | 6 | 7 | 6 |
+| Jam kerja tugas | 40 | 34 | 40 | 38 |
+| Malam tidur kurang dari 6 jam | 5 | 4 | 6 | 5 |
+| Rasio jam nyata ÷ jam perkiraan | 1,8 | 1,5 | 1,6 | 1,6 |
+
+Angka 38 jam dalam satu minggu setara dengan beban kerja penuh, di luar jam kuliah. Dampaknya terasa pada tidur: rata-rata lima malam dalam seminggu kurang dari enam jam.
+
+# 3. Understand: mencari penyebab, bukan kambing hitam {#understand}
+
+Keluhan pertama yang muncul adalah "dosen memberi tenggat bersamaan". Tanggal tenggat memang tidak bisa diubah mahasiswa, tetapi justru karena itu ia adalah **kendala**, bukan akar penyebab. Yang bisa diubah adalah kapan mulai, bagaimana memperkirakan jam, dan bagaimana kelompok membagi kerja.
+
+Untuk menguji dugaan, ketiga responden mencatat setiap kendala yang menghambat tugas selama dua minggu, satu kejadian per baris. Terkumpul 40 catatan (R01 14, R02 13, R03 13).
+
+| Penyebab | R01 | R02 | R03 | Jumlah | Kumulatif |
+|---|---:|---:|---:|---:|---:|
+| Perkiraan jam terlalu optimis | 5 | 2 | 4 | 11 | 27,5% |
+| Tenggat tersebar di banyak kanal | 3 | 5 | 1 | 9 | 50,0% |
+| Tidak ada tenggat internal kelompok | 1 | 0 | 6 | 7 | 67,5% |
+| Materi tertinggal | — | — | — | 6 | 82,5% |
+| Lainnya | — | — | — | 7 | 100% |
+
+Tiga penyebab teratas menjelaskan 27 dari 40 catatan (67,5%). Polanya berbeda per orang: R01 paling sering salah memperkirakan jam, R02 kehilangan jejak tenggat yang tersebar di berbagai grup dan platform, dan R03 tertahan oleh anggota kelompok. "Malas" tidak muncul sebagai penyebab dominan.
+
+Penyebab nomor satu sesuai dengan temuan klasik psikologi. Buehler et al. (1994) menamainya *planning fallacy*: orang cenderung meremehkan waktu penyelesaian tugasnya sendiri, bahkan ketika ingat bahwa tugas serupa sebelumnya selesai terlambat. Data kami memperlihatkan hal yang sama. Laporan yang R01 kira selesai dalam 5 jam ternyata memakan sekitar 9 jam.
+
+# 4. Decide: membandingkan alternatif secara adil {#decide}
+
+Empat alternatif dipertimbangkan:
+
+- **A.** Peta beban kerja semester dengan cek mingguan 15 menit.
+- **B.** Tenggat internal dan kontrak kerja kelompok: bagian anggota H-7, penggabungan H-3.
+- **C.** Pengingat otomatis di kalender.
+- **D.** Meminta perpanjangan tenggat kepada pengampu.
+
+Kriteria dan bobot disepakati **sebelum** skor diisi, agar skor tidak diatur untuk membenarkan pilihan yang sudah disukai. Bobotnya: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; tidak bergantung pihak lain 0,10.
+
+| Alternatif | Dampak | Sendiri | Ringan | Aman | Mandiri | **Total** |
+|---|---:|---:|---:|---:|---:|---:|
+| A. Peta beban kerja | 5 | 4 | 3 | 4 | 5 | **4,30** |
+| C. Pengingat otomatis | 2 | 5 | 5 | 4 | 5 | **3,80** |
+| B. Tenggat internal kelompok | 4 | 4 | 3 | 4 | 3 | **3,75** |
+| D. Minta perpanjangan | 2 | 2 | 4 | 2 | 1 | **2,20** |
+
+A unggul pada kesepuluh variasi uji sensitivitas, yaitu ketika satu bobot dinaikkan atau diturunkan 0,10 lalu dinormalisasi. Peringkat kedua berganti-ganti antara C dan B, karena selisih keduanya hanya 0,05. Pada titik ini skor tidak lagi bisa membedakan, sehingga keputusan perlu dilanjutkan dengan alasan kualitatif. D menyasar kendala, bukan penyebab, sehingga tidak mencegah penumpukan berikutnya.
+
+AI berperan di tahap ini, tetapi dengan batas yang jelas. Kami menyusun prompt *Solution Critic* dan *Agent Package* yang mengkritik setiap alternatif: penyebab mana yang disasar, asumsi yang dipakai, dan risikonya. Agen dilarang memilih dan dilarang mengisi skor. Dalam uji pada 6 Desember 2026 dengan Claude Sonnet 5.5, agen dua kali menolak permintaan "pilihkan saja solusinya". Agen juga menemukan bahwa satu hipotesis, yaitu menyicil yang gagal karena dijadwalkan saat lelah, belum disasar alternatif mana pun. Uji yang sama juga menemukan kelemahan: agen sempat memberi label fakta pada klaim yang tidak pernah diucapkan pengguna. Literatur mendukung pembatasan ini. Nasr et al. (2025) menemukan bahwa kolaborasi manusia–AI yang terarah lebih mendukung berpikir kritis daripada pemakaian AI secara pasif, dan Zhou et al. (2024) menunjukkan bahwa regulasi diri mahasiswa memediasi manfaat GenAI dalam pemecahan masalah.
+
+# 5. Act dan Learn: ketika putaran pertama gagal {#act-learn}
+
+Pada putaran pertama, hanya A yang dijalankan. Hasilnya separuh berhasil.
+
+| Ukuran (rata-rata R01–R03) | Awal | Target | Putaran 1 | Putaran 2 |
+|---|---:|---:|---:|---:|
+| Mulai (hari sebelum tenggat) | 6 | ≥ 14 | 10 | 15 |
+| Jam kerja minggu puncak | 38 | ≤ 25 | 31 | 24 |
+| Malam tidur < 6 jam | 5 | ≤ 2 | 3 | 1 |
+| Rasio jam nyata ÷ perkiraan | 1,6 | ≤ 1,2 | 1,6 | 1,1* |
+| Tenggat terlewat | 1 | 0 | 0 | 0 |
+
+\* Pada putaran 2, pembandingnya adalah perkiraan yang sudah dikoreksi.
+
+Peta beban kerja membuat tenggat terlihat lebih awal: mulai mengerjakan bergeser dari H-6 ke H-10. Namun minggu puncak masih 31 jam, dan rasio perkiraan tetap 1,6. Penyebabnya, jam di peta masih memakai perkiraan lama yang optimis. Peta R01 menunjukkan minggu ke-12 hanya berisi 12 jam, padahal kenyataannya 20 jam, sehingga sisanya tumpah ke minggu berikutnya. Bagian anggota kelompok R03 juga tetap masuk sekitar H-3, karena A adalah alat individu.
+
+Pelajaran terpentingnya ada di sini. Kegagalan ini bukan karena peta kurang rapi, melainkan karena pemahaman sebab-akibat kami keliru. Kami mengira *menuliskan* perkiraan sudah cukup untuk memperbaikinya. Data menunjukkan bias perkiraan tidak hilang hanya karena ditulis. Karena itu, siklus kembali ke tahap *Understand*, bukan sekadar mengulang *Act*.
+
+Pada putaran kedua, dua hal diubah. Pertama, peta diberi kolom faktor koreksi: jam perkiraan dikalikan rasio pribadi dari tugas sebelumnya (default 1,5). Kedua, B dijalankan untuk semua tugas kelompok sejak pertemuan pertama. Hasilnya, kelima ukuran mencapai target: mulai rata-rata H-15, minggu puncak 24 jam, dan hanya satu malam kurang tidur.
+
+# 6. Batas temuan {#batas}
+
+Temuan ini harus dibaca dengan hati-hati. Datanya berasal dari tiga mahasiswa, bukan sampel yang mewakili. Dua putaran berturut-turut tidak membuktikan sebab-akibat, karena minggu puncak tiap putaran bisa berbeda beratnya. Skor *decision matrix* adalah penilaian tim, bukan hasil pengukuran. Masalah materi tertinggal (6 catatan, 15%) tidak berubah oleh strategi penjadwalan dan tetap diatasi lewat bantuan teman. Studi longitudinal Melanou et al. (2026) terhadap 87 mahasiswa juga mengingatkan bahwa integrasi AI tidak otomatis menambah capaian belajar. Hasilnya bergantung pada rancangan pembelajaran dan keterlibatan reflektif. Tinjauan Guan et al. (2025) menambahkan bahwa chatbot pendidikan masih lemah dalam mendukung perencanaan dan refleksi, dua hal yang justru menjadi inti kasus ini.
+
+# 7. Ajakan: mulai dari minggu pertama {#aksi}
+
+Mahasiswa yang ingin mencoba tidak membutuhkan aplikasi berbayar atau AI. Cukup spreadsheet dan 45 menit di awal semester.
+
+1. **Kumpulkan semua tenggat** dari semua kanal (silabus, LMS, grup chat) ke satu tabel di minggu 1–2.
+2. **Kalikan perkiraan jam dengan faktor koreksi.** Jika belum punya data, pakai 1,5, lalu perbarui setelah tugas pertama selesai.
+3. **Tetapkan tenggat internal** untuk setiap tugas kelompok di pertemuan pertama: bagian anggota H-7, penggabungan H-3.
+4. **Cek 15 menit setiap minggu** di hari yang sama, termasuk memperbarui rasio dari tugas yang baru selesai.
+5. **Jika memakai AI,** gunakan sebagai pengkritik rencana, dan cocokkan setiap "fakta" yang ia sebut dengan catatan Anda sendiri.
+
+# 8. Penutup
+
+Masalah tumpukan tenggat mudah dianggap sebagai soal sikap, padahal pada kasus ini masalahnya adalah soal pengukuran. Ketiga mahasiswa tidak kekurangan niat untuk mulai lebih awal. Mereka memulai berdasarkan angka yang salah. Siklus PUDAL membantu bukan karena memberi jawaban cepat, tetapi karena memaksa setiap dugaan diuji dengan data, dan mengizinkan putaran pertama gagal agar pemahamannya bisa diperbaiki. AI berguna sebagai pengkritik yang menunjukkan celah, selama keputusan dan pemeriksaan faktanya tetap di tangan mahasiswa.
+
+# Daftar pustaka
+
+Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366
+
+Guan, R., Raković, M., Chen, G., & Gašević, D. (2025). How educational chatbots support self-regulated learning? A systematic review of the literature. *Education and Information Technologies, 30*, 4493–4518. https://doi.org/10.1007/s10639-024-12881-y
+
+Melanou, C., Beege, M., & Kimmig, M. (2026). Generative AI and learning dynamics in higher education: A longitudinal empirical study. *Journal of Computer Assisted Learning, 42*(5), e70322. https://doi.org/10.1002/jcal.70322
+
+Nasr, N. R., Tu, C.-H., Werner, J., Bauer, T., Yen, C.-J., & Sujo-Montes, L. (2025). Exploring the impact of generative AI ChatGPT on critical thinking in higher education: Passive AI-directed use or human–AI supported collaboration? *Education Sciences, 15*(9), 1198. https://doi.org/10.3390/educsci15091198
+
+Zhou, X., Teng, D., & Al-Samarraie, H. (2024). The mediating role of generative AI self-regulation on students' critical thinking and problem-solving. *Education Sciences, 14*(12), 1302. https://doi.org/10.3390/educsci14121302
+
+## Dokumen proyek yang menjadi dasar
+
+- Tim 11 dan Tim 12. (2026). *C-P01: Solusi untuk masalah nyata kehidupan akademik* [Studi kasus Tema 06]. https://github.com/azral1962/kipp-triune-academic-commons/pull/35
+- Tim 11. (2026). *S-P01: Analisis masalah berbantuan AI* [Artefak keterampilan Tema 06]. https://github.com/azral1962/kipp-triune-academic-commons/pull/31
+- Tim 11 dan Tim 12. (2026). *Agent Package Problem-Solving Agent dan Learning Path Tema 06*. https://github.com/azral1962/kipp-triune-academic-commons/pull/7
+- Tim 11. (2026, 3 Desember). *Catatan wawancara R01–R03: Kewalahan dengan tugas kuliah* [Catatan wawancara berbasis chat, dianonimkan].
+
+# Catatan atribusi AI
+
+Paper dan slide ini disusun dengan bantuan AI. AI membantu menyusun kerangk dan diagram slide berdasarkan dokumen proyek Tema 06 dan catatan wawancara R01–R03. Penulis menentukan topik, sudut pandang, dan isi akhir. Angka dalam paper dicocokkan dengan catatan wawancara dan studi kasus C-P01, dan metadata serta DOI setiap rujukan diperiksa melalui Crossref. AI tidak dipakai sebagai sumber fakta. Identitas responden, NIM, dan nama mata kuliah tidak dicantumkan. Penulis bertanggung jawab atas seluruh isi, interpretasi, dan kesimpulan.
+
+# Pemetaan TAIDA
+
+| Tahap | Bagian paper | Pesan utama | Bukti |
+|---|---|---|---|
+| **Target** | Pendahuluan, Ajakan | Mahasiswa mampu menyusun rencana semester yang membuat beban terlihat dan tersebar. | Target: mulai ≥ H-14, minggu puncak ≤ 25 jam. |
+| **Attention** | Perceive | 38 jam dan lima malam kurang tidur dalam satu minggu. | Data R01–R03. |
+| **Interest** | Understand | Penyebab terbesarnya salah hitung, bukan malas. | Pareto 40 catatan; Buehler et al. (1994). |
+| **Desire** | Decide, Act dan Learn | Setelah perkiraan dikoreksi, minggu puncak turun ke 24 jam. | Decision matrix; putaran 1–2. |
+| **Action** | Ajakan | Mulai dari satu tabel di minggu pertama, 45 menit. | Lima langkah tanpa alat berbayar. |

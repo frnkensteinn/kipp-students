@@ -1,0 +1,34 @@
+---
+title: "Portfolio UAS — KIPP Triune Academic Commons"
+status: "Siap dinilai"
+week: 16
+self_score: " - "
+assessor_score: " - "
+---
+
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
+
+- **Tim:** Tim 11. Ketua: Ihsan Fadhlih Akbar (18225021).
+- **Anggota:** Ihsan Fadhlih Akbar, Mouristio, Pelangi, Sabrina, Razka.
+- **Tema:** 06 — AI for Academic Problem Solving.
+- **Repo resmi:** [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
+- **Periode:** Desember 2026.
+- **Status:** [PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7) sudah di-merge ke `main` pada 7 Desember 2026, setelah revisi sesuai review Tim 12 (commit `cbcd1f2`). PR anggota lain (#8, #30, #31, #35) dan PR Tim 12 (#28) juga sudah di-merge pada hari yang sama.
+
+- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+- [Showcase dan Hasil](03-showcase.qmd)
+- [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper TAIDA: Bukan Malas, tetapi Salah Hitung](05-paper-taida.qmd) · [Slide](06-slide-taida.qmd)
+
+## Pemeriksaan submisi
+
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Halaman 01–04 tidak diisi sesuai arahan dosen; paper dan slide TAIDA ada di 05–06.)*
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+
+[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

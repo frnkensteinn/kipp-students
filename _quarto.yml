@@ -92,6 +92,16 @@ website:
         - portfolio/week-13.qmd
         - portfolio/week-14.qmd
         - portfolio/week-15.qmd
+        - section: "UAS — Triune Academic Commons"
+          contents:
+            - portfolio/UAS/index.qmd
+            - portfolio/UAS/01-penugasan-kontribusi.qmd
+            - portfolio/UAS/02-review-dan-uji.qmd
+            - portfolio/UAS/03-showcase.qmd
+            - portfolio/UAS/04-refleksi-individual.qmd
+            - portfolio/UAS/05-paper-taida.qmd
+            - text: "Slide TAIDA"
+              href: portfolio/UAS/06-slide-taida.qmd
     - id: assessment
       title: "Assessment"
       style: docked

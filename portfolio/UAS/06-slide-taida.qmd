@@ -1,0 +1,347 @@
+---
+pagetitle: "Bukan Malas, tetapi Salah Hitung · Ihsan Fadhlih Akbar"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    progress: true
+    controls: true
+    transition: fade
+    background-transition: fade
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.06
+    navigation-mode: linear
+    hash: true
+    include-in-header:
+      text: |
+        <style>
+        .reveal {
+          font-family: Inter, "Aptos", "Segoe UI", sans-serif;
+          color: #172b4d;
+          background: #fbfcfe;
+        }
+        .reveal .slides section {
+          text-align: left;
+          padding: 0.18em 0.38em;
+        }
+        .reveal .slide-kicker {
+          color: #0f766e;
+          font-size: 0.52em;
+          font-weight: 800;
+          letter-spacing: 0.16em;
+          text-transform: uppercase;
+          margin-bottom: 0.45em;
+        }
+        .reveal .hero {
+          color: #102a43;
+          font-size: 1.72em;
+          font-weight: 850;
+          line-height: 1.08;
+          letter-spacing: -0.035em;
+          margin: 0.08em 0 0.18em;
+        }
+        .reveal .lede {
+          color: #486581;
+          font-size: 0.83em;
+          line-height: 1.3;
+          margin: 0 0 0.8em;
+          max-width: 95%;
+        }
+        .reveal .columns {
+          align-items: center;
+          gap: 1.2em;
+        }
+        .reveal .column {
+          min-width: 0;
+        }
+        .reveal ul {
+          font-size: 0.72em;
+          line-height: 1.36;
+          margin: 0.25em 0 0 0.9em;
+        }
+        .reveal li {
+          margin: 0 0 0.55em 0;
+          padding-left: 0.1em;
+        }
+        .reveal li::marker {
+          color: #0f766e;
+        }
+        .reveal .diagram-panel {
+          background: #f3f7fb;
+          border: 1px solid #d9e4ef;
+          border-radius: 18px;
+          padding: 0.85em 0.65em;
+          box-shadow: 0 12px 28px rgba(16, 42, 67, 0.07);
+        }
+        .reveal .diagram-panel .mermaid {
+          background: transparent;
+          text-align: center;
+        }
+        .reveal .diagram-panel svg {
+          max-width: 100%;
+          height: auto;
+        }
+        .reveal .source-line {
+          color: #718096;
+          font-size: 0.43em;
+          line-height: 1.25;
+          margin-top: 0.7em;
+          letter-spacing: 0.01em;
+        }
+        .reveal .callout {
+          color: #155e59;
+          background: #e8f5f3;
+          border-left: 4px solid #0f766e;
+          border-radius: 9px;
+          padding: 0.65em 0.8em;
+          font-size: 0.68em;
+          line-height: 1.3;
+          margin: 0.65em 0;
+        }
+        .reveal .mini-label {
+          color: #64748b;
+          font-size: 0.48em;
+          font-weight: 700;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          margin-bottom: 0.25em;
+        }
+        .reveal .notes {
+          display: none;
+        }
+        </style>
+        <style>
+        .reveal .diagram-panel .mermaid svg foreignObject { overflow: visible; }
+        .reveal .slides section > h2 { display: none; }
+        .reveal .hero { font-size: 1.3em !important; }
+        .reveal .lede { font-size: 0.7em !important; margin-bottom: 0.5em !important; }
+        .reveal ul { font-size: 0.66em !important; }
+        .reveal .callout { font-size: 0.6em !important; }
+        .reveal .diagram-panel { padding: 0.5em !important; }
+        .reveal .diagram-panel svg { max-width: 100% !important; max-height: 360px !important; width: auto !important; height: auto !important; }
+        .reveal .columns { align-items: flex-start !important; }
+        .reveal .diagram-panel .mermaid .nodeLabel { white-space: nowrap; }
+        </style>
+execute:
+  eval: true
+  echo: false
+  warning: false
+---
+
+## 01 · Target + Attention
+
+<div class="slide-kicker">Problem akademik · Ihsan Fadhlih Akbar (18225021)</div>
+<div class="hero">Satu minggu, empat tenggat, 38 jam</div>
+<div class="lede">Tiga mahasiswa STI tingkat 2 mencatat minggu puncak tugas mereka.</div>
+
+::: {.columns}
+:::: {.column width="44%"}
+<div class="mini-label">Rata-rata R01–R03 · minggu puncak</div>
+
+- 3–4 tugas besar bertenggat dalam 7 hari.
+- Mulai rata-rata H-6.
+- 38 jam kerja tugas, di luar jam kuliah.
+- 5 malam tidur < 6 jam.
+
+<div class="callout">Target: mulai ≥ H-14 dan minggu puncak ≤ 25 jam.</div>
+::::
+:::: {.column width="56%"}
+<div class="diagram-panel">
+
+```{mermaid}
+flowchart LR
+    A["Kondisi awal<br/>H-6 · 38 jam<br/>5 malam kurang tidur"] --> B["Kesenjangan<br/>13 jam terlalu berat<br/>di satu minggu"]
+    B --> C["Target<br/>≥ H-14<br/>≤ 25 jam"]
+
+    classDef current fill:#fff1e8,stroke:#d97706,color:#7c2d12,stroke-width:2px;
+    classDef gap fill:#fef9c3,stroke:#ca8a04,color:#713f12,stroke-width:2px;
+    classDef target fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class A current;
+    class B gap;
+    class C target;
+```
+
+</div>
+::::
+:::
+
+<div class="source-line">Sumber: Wawancara R01–R03 (3 Desember 2026) · C-P01 Tema 06, KIPP Triune Academic Commons</div>
+
+::: {.notes}
+Pernahkah kalian punya minggu ketika empat tugas besar jatuh tempo bersamaan? Tiga mahasiswa STI tingkat 2 yang kami wawancarai pada 3 Desember mengalaminya. Rata-rata mereka mulai enam hari sebelum tenggat, bekerja 38 jam di minggu puncak, di luar jam kuliah, dan lima malam tidur kurang dari enam jam. Targetnya jelas: tugas besar dimulai paling lambat dua minggu sebelumnya, dan minggu puncak paling banyak 25 jam. Pertanyaannya, apa yang sebenarnya membuat tugas menumpuk?
+:::
+
+## 02 · Interest
+
+<div class="slide-kicker">TAIDA · INTEREST</div>
+<div class="hero">Bukan malas, tetapi salah hitung</div>
+<div class="lede">40 catatan kendala dalam dua minggu, dianalisis dengan Pareto.</div>
+
+::: {.columns}
+:::: {.column width="44%"}
+- Perkiraan jam terlalu optimis: **11**.
+- Tenggat tersebar di banyak kanal: **9**.
+- Tidak ada tenggat internal kelompok: **7**.
+- Jam nyata = 1,5–1,8× perkiraan sendiri.
+
+<div class="callout">Tiga penyebab = 67,5% catatan. "Malas" bukan penyebab dominan.</div>
+::::
+:::: {.column width="56%"}
+<div class="diagram-panel">
+
+```{mermaid}
+flowchart TD
+    A["Perkiraan jam<br/>optimis · 11"] --> D["Tugas menumpuk<br/>di minggu puncak"]
+    B["Tenggat tersebar<br/>banyak kanal · 9"] --> D
+    C["Tanpa tenggat<br/>internal kelompok · 7"] --> D
+    E["Tanggal tenggat<br/>dari dosen"] -.->|"kendala,<br/>bukan penyebab"| D
+
+    classDef cause fill:#fff1e8,stroke:#d97706,color:#7c2d12,stroke-width:2px;
+    classDef sym fill:#fef9c3,stroke:#ca8a04,color:#713f12,stroke-width:2px;
+    classDef limit fill:#f1f5f9,stroke:#64748b,color:#334155,stroke-width:2px;
+    class A,B,C cause;
+    class D sym;
+    class E limit;
+```
+
+</div>
+::::
+:::
+
+<div class="source-line">Sumber: Catatan kendala R01–R03 · S-P01 · Buehler et al. (1994), planning fallacy</div>
+
+::: {.notes}
+Keluhan pertama biasanya: dosen memberi tenggat bersamaan. Tapi tanggal tenggat tidak bisa kita ubah, jadi itu kendala, bukan penyebab. Kami minta ketiga responden mencatat setiap hambatan selama dua minggu. Dari 40 catatan, tiga penyebab teratas menjelaskan 27 catatan. Yang paling sering adalah perkiraan jam yang terlalu optimis. Jam nyata mereka 1,5 sampai 1,8 kali perkiraan sendiri. Laporan yang dikira 5 jam ternyata 9 jam. Psikologi menyebut ini planning fallacy, dari Buehler dan kawan-kawan tahun 1994: kita meremehkan waktu tugas kita sendiri, bahkan ketika ingat pernah terlambat. Jadi masalahnya bukan malas, melainkan salah hitung.
+:::
+
+## 03 · Desire — Keputusan
+
+<div class="slide-kicker">TAIDA · DESIRE</div>
+<div class="hero">Bobot dulu, skor kemudian</div>
+<div class="lede">Decision matrix berbobot; AI hanya mengkritik, tidak memilih.</div>
+
+::: {.columns}
+:::: {.column width="44%"}
+- **A** Peta beban kerja + cek mingguan: **4,30**.
+- **C** Pengingat otomatis: 3,80.
+- **B** Tenggat internal kelompok: 3,75.
+- **D** Minta perpanjangan: 2,20 (hanya menyasar kendala).
+
+<div class="callout">AI menolak "pilihkan saja" dua kali; skor diisi manusia.</div>
+::::
+:::: {.column width="56%"}
+<div class="diagram-panel">
+
+```{mermaid}
+flowchart TD
+    A["Bobot disepakati<br/>sebelum skor<br/>dampak 0,35 · dst."] --> B["AI mengkritik<br/>tiap alternatif<br/>tidak memilih"]
+    B --> C["Skor diisi<br/>manusia"]
+    C --> D["Uji sensitivitas<br/>A unggul di<br/>10/10 variasi"]
+    D --> E["B vs C beda 0,05<br/>→ alasan kualitatif"]
+
+    classDef human fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px;
+    classDef ai fill:#ccfbf1,stroke:#0f766e,color:#134e4a,stroke-width:2px;
+    classDef out fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class A,C human;
+    class B ai;
+    class D,E out;
+```
+
+</div>
+::::
+:::
+
+<div class="source-line">Sumber: C-P01 · Agent Package Tema 06 (uji 6 Desember 2026, Claude Sonnet 5.5) · Nasr et al. (2025) · Zhou et al. (2024)</div>
+
+::: {.notes}
+Kami membandingkan empat alternatif. Bobot disepakati dulu sebelum memberi skor, supaya skor tidak diatur untuk membenarkan pilihan yang sudah disukai. Dampak pada akar penyebab diberi bobot terbesar, 0,35. Hasilnya, peta beban kerja menang dengan 4,30 dan tetap unggul pada sepuluh variasi bobot. Pengingat dan tenggat internal kelompok hanya beda 0,05, jadi skor tidak bisa membedakannya, dan keputusan perlu alasan manusia. AI kami pakai sebagai pengkritik. Ia menunjukkan penyebab mana yang tidak disasar setiap alternatif, dan dua kali menolak ketika diminta memilihkan solusi. Literatur juga mendukung ini: kolaborasi yang terarah lebih baik daripada memakai AI secara pasif.
+:::
+
+## 04 · Desire — Hasil
+
+<div class="slide-kicker">TAIDA · DESIRE</div>
+<div class="hero">Putaran 1 gagal, dan itu berguna</div>
+<div class="lede">Menulis perkiraan tidak menghapus biasnya; perkiraan perlu dikoreksi.</div>
+
+::: {.columns}
+:::: {.column width="44%"}
+- Putaran 1 (A saja): mulai H-10, tetapi masih **31 jam**; rasio tetap 1,6.
+- Kembali ke *Understand*: perkiraan di peta masih bias.
+- Putaran 2: faktor koreksi + tenggat internal kelompok.
+- Hasil: H-15 · **24 jam** · 1 malam kurang tidur.
+
+<div class="callout">3 responden, 2 putaran: belum bukti umum. Materi tertinggal tidak berubah.</div>
+::::
+:::: {.column width="56%"}
+<div class="diagram-panel">
+
+```{mermaid}
+flowchart LR
+    A["Awal<br/>38 jam"] --> B["Putaran 1<br/>peta saja<br/>31 jam"]
+    B --> C["Learn<br/>perkiraan<br/>masih bias"]
+    C --> D["Putaran 2<br/>× faktor koreksi<br/>+ tenggat kelompok<br/>24 jam"]
+
+    classDef start fill:#fff1e8,stroke:#d97706,color:#7c2d12,stroke-width:2px;
+    classDef mid fill:#fef9c3,stroke:#ca8a04,color:#713f12,stroke-width:2px;
+    classDef learn fill:#ccfbf1,stroke:#0f766e,color:#134e4a,stroke-width:2px;
+    classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class A start;
+    class B mid;
+    class C learn;
+    class D done;
+```
+
+</div>
+::::
+:::
+
+<div class="source-line">Sumber: C-P01 putaran 1–2 · Melanou et al. (2026) · Guan et al. (2025)</div>
+
+::: {.notes}
+Putaran pertama hanya menjalankan peta beban kerja. Mulai mengerjakan bergeser dari H-6 ke H-10, tetapi minggu puncak masih 31 jam. Rasio perkiraan tetap 1,6. Ternyata kami salah memahami sebab-akibat: kami mengira menuliskan perkiraan sudah cukup, padahal biasnya tetap ada. Peta R01 menunjukkan 12 jam di minggu ke-12, padahal kenyataannya 20. Jadi kami kembali ke tahap Understand. Di putaran kedua, perkiraan dikalikan faktor koreksi pribadi, dan tugas kelompok diberi tenggat internal. Hasilnya, mulai rata-rata H-15, minggu puncak 24 jam, dan hanya satu malam kurang tidur. Batasannya: hanya tiga orang dan dua putaran, dan materi yang tertinggal tidak terselesaikan dengan strategi ini.
+:::
+
+## 05 · Action
+
+<div class="slide-kicker">TAIDA · ACTION</div>
+<div class="hero">45 menit di minggu pertama</div>
+<div class="lede">Tanpa aplikasi berbayar. Cukup satu spreadsheet.</div>
+
+::: {.columns}
+:::: {.column width="44%"}
+- Kumpulkan semua tenggat dari semua kanal.
+- Kalikan perkiraan jam × 1,5, lalu perbarui.
+- Tenggat internal kelompok: bagian H-7, gabung H-3.
+- Cek 15 menit di hari yang sama tiap minggu.
+
+<div class="callout">Pakai AI sebagai pengkritik, dan cek setiap "fakta" yang ia sebut.</div>
+::::
+:::: {.column width="56%"}
+<div class="diagram-panel">
+
+```{mermaid}
+flowchart LR
+    A["KUMPULKAN<br/>semua tenggat"] --> B["KOREKSI<br/>jam × 1,5"]
+    B --> C["SEPAKATI<br/>tenggat<br/>kelompok"]
+    C --> D["CEK<br/>15 menit<br/>per minggu"]
+
+    classDef step fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e,stroke-width:2px;
+    classDef verify fill:#fef3c7,stroke:#d97706,color:#78350f,stroke-width:2px;
+    classDef share fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class A,B step;
+    class C verify;
+    class D share;
+```
+
+</div>
+::::
+:::
+
+<div class="source-line">Sumber: C-P01 (templat peta beban kerja dan kontrak kelompok) · Learning Path Tema 06</div>
+
+::: {.notes}
+Yang bisa kalian lakukan minggu depan cukup empat langkah. Kumpulkan semua tenggat dari silabus, LMS, dan grup chat ke satu tabel. Kalikan perkiraan jam kalian dengan 1,5, lalu perbarui angkanya setelah tugas pertama selesai. Untuk tugas kelompok, sepakati tenggat internal sejak pertemuan pertama: bagian anggota H-7, penggabungan H-3. Lalu luangkan 15 menit setiap minggu di hari yang sama untuk mengecek. Kalau memakai AI, jadikan ia pengkritik rencana, dan cek setiap fakta yang ia sebut. Masalahnya bukan malas, tapi salah hitung, dan salah hitung bisa diperbaiki.
+:::
